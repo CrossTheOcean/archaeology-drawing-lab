@@ -1,0 +1,31 @@
+{
+  "approval_boundary": "Automatic checks do not replace archaeological or measurement review.",
+  "created_at_utc": "2026-11-17T07:45:32.165659+00:00",
+  "human_approved": false,
+  "input_scene": "samples/synthetic/scene_r1.json",
+  "input_scene_sha256": "2793c01d9eb3d60e08559bceca4d44a80255c3af9afd261e1bf7e270200ce157",
+  "output_scene": "samples/synthetic/scene_r1.json",
+  "output_scene_sha256": "2793c01d9eb3d60e08559bceca4d44a80255c3af9afd261e1bf7e270200ce157",
+  "parameters": {
+    "scale": "2.0"
+  },
+  "parent_revision": null,
+  "png": "samples/output/verified/round1/synthetic_vessel_r1.png",
+  "png_sha256": "ff5f4a98331a23003db9d77a50f1a18ec9e5421764a4b160c2cde87fd640d8be",
+  "qa_status": "manual_review",
+  "revision_author": "none",
+  "revision_file": null,
+  "revision_file_sha256": null,
+  "revision_id": null,
+  "scene_hash": "0f7765d8fe4efcfae34710f00260db6d1f32529358ea54549dc6b4880abc1000",
+  "scene_id": "synthetic_vessel",
+  "scene_revision": 1,
+  "software": {
+    "Pillow": "13.0.0",
+    "archdraw": "0.1.0",
+    "cairosvg": "2.9.1",
+    "pydantic": "2.14.3"
+  },
+  "svg": "samples/output/verified/round1/synthetic_vessel_r1.svg",
+  "svg_sha256": "6e0250302ecfab7d24f3f5339d88771a827e0056068545c9bd3667afdb56e849"
+}

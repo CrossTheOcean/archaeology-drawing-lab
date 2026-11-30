@@ -1,0 +1,37 @@
+{
+  "sample_id": "M77_2",
+  "revision": 1,
+  "ground_truth_revealed_before_freeze": false,
+  "files": [
+    {
+      "filename": "M77_2_scene_r1.json",
+      "version_id": "fb75b8b3-1c5f-48d4-9f92-db69d28b7ef4",
+      "sha256": "36bdfeed2dcec1fed6bdb034193fe603de9a79d97fe73d83de2650f51d12e420",
+      "bytes": 16109
+    },
+    {
+      "filename": "M77_2_scene_r1.svg",
+      "version_id": "8c61fc19-510d-4a2c-8344-dcb946114846",
+      "sha256": "1aeecf25d3f568d10acfab027e39115e3f156fa95084bff9991d407b40cecd6e",
+      "bytes": 4352
+    },
+    {
+      "filename": "M77_2_scene_r1.png",
+      "version_id": "e1ed46a3-6503-46a6-9fc1-57d79ebd4133",
+      "sha256": "080527ad1537910f7ee64b60ff92efb6a5e3a04728ada8ad4080cb828783428d",
+      "bytes": 55086
+    },
+    {
+      "filename": "M77_2_qa_r1.json",
+      "version_id": "ae2139b1-4d05-4033-92bd-c464a16f1b7a",
+      "sha256": "45c56873ff32086b5df26b95128a4faea2a84ced1d9cca907068861a50ef9257",
+      "bytes": 2764
+    },
+    {
+      "filename": "M77_2_blind_notes.md",
+      "version_id": "0783221f-4e42-4a1b-b25a-6592345bbf84",
+      "sha256": "808a3665dc7f6b426424bdbb7a20ea48930f61ffb5995b4a8af8316bf05b7152",
+      "bytes": 2719
+    }
+  ]
+}

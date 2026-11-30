@@ -1,0 +1,1352 @@
+{
+  "canvas": {
+    "coordinate_unit": "px",
+    "dpi": 300,
+    "height": 1600,
+    "physical_height": null,
+    "physical_width": null,
+    "scale_description": "unknown",
+    "width": 1067
+  },
+  "elements": [
+    {
+      "category": "Detail",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 347.0,
+              "y": 226.0
+            },
+            "control2": {
+              "x": 363.0,
+              "y": 225.0
+            },
+            "end": {
+              "x": 385.0,
+              "y": 226.0
+            }
+          },
+          {
+            "control1": {
+              "x": 475.0,
+              "y": 228.0
+            },
+            "control2": {
+              "x": 593.0,
+              "y": 227.0
+            },
+            "end": {
+              "x": 685.0,
+              "y": 225.0
+            }
+          },
+          {
+            "control1": {
+              "x": 702.0,
+              "y": 225.0
+            },
+            "control2": {
+              "x": 716.0,
+              "y": 229.0
+            },
+            "end": {
+              "x": 722.0,
+              "y": 240.0
+            }
+          }
+        ],
+        "start": {
+          "x": 339.0,
+          "y": 232.0
+        }
+      },
+      "id": "m181_1_rim_rear_edge",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Rear lip edge is locally abraded and restored; only the visible upper rim trace is recorded.",
+      "visible": true
+    },
+    {
+      "category": "Profile",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 336.0,
+              "y": 238.0
+            },
+            "control2": {
+              "x": 335.0,
+              "y": 245.0
+            },
+            "end": {
+              "x": 341.0,
+              "y": 252.0
+            }
+          },
+          {
+            "control1": {
+              "x": 345.0,
+              "y": 282.0
+            },
+            "control2": {
+              "x": 351.0,
+              "y": 321.0
+            },
+            "end": {
+              "x": 357.0,
+              "y": 342.0
+            }
+          },
+          {
+            "control1": {
+              "x": 362.0,
+              "y": 349.0
+            },
+            "control2": {
+              "x": 369.0,
+              "y": 348.0
+            },
+            "end": {
+              "x": 372.0,
+              "y": 348.0
+            }
+          },
+          {
+            "control1": {
+              "x": 374.0,
+              "y": 378.0
+            },
+            "control2": {
+              "x": 373.0,
+              "y": 416.0
+            },
+            "end": {
+              "x": 374.0,
+              "y": 438.0
+            }
+          },
+          {
+            "control1": {
+              "x": 374.0,
+              "y": 450.0
+            },
+            "control2": {
+              "x": 365.0,
+              "y": 457.0
+            },
+            "end": {
+              "x": 353.0,
+              "y": 466.0
+            }
+          },
+          {
+            "control1": {
+              "x": 326.0,
+              "y": 490.0
+            },
+            "control2": {
+              "x": 302.0,
+              "y": 526.0
+            },
+            "end": {
+              "x": 280.0,
+              "y": 559.0
+            }
+          },
+          {
+            "control1": {
+              "x": 251.0,
+              "y": 602.0
+            },
+            "control2": {
+              "x": 229.0,
+              "y": 650.0
+            },
+            "end": {
+              "x": 214.0,
+              "y": 691.0
+            }
+          },
+          {
+            "control1": {
+              "x": 205.0,
+              "y": 714.0
+            },
+            "control2": {
+              "x": 199.0,
+              "y": 727.0
+            },
+            "end": {
+              "x": 193.0,
+              "y": 739.0
+            }
+          }
+        ],
+        "start": {
+          "x": 339.0,
+          "y": 232.0
+        }
+      },
+      "id": "m181_1_profile_left_upper",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Handle",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 182.0,
+              "y": 739.0
+            },
+            "control2": {
+              "x": 172.0,
+              "y": 744.0
+            },
+            "end": {
+              "x": 167.0,
+              "y": 752.0
+            }
+          },
+          {
+            "control1": {
+              "x": 162.0,
+              "y": 762.0
+            },
+            "control2": {
+              "x": 163.0,
+              "y": 776.0
+            },
+            "end": {
+              "x": 170.0,
+              "y": 784.0
+            }
+          },
+          {
+            "control1": {
+              "x": 176.0,
+              "y": 791.0
+            },
+            "control2": {
+              "x": 183.0,
+              "y": 793.0
+            },
+            "end": {
+              "x": 188.0,
+              "y": 790.0
+            }
+          }
+        ],
+        "start": {
+          "x": 193.0,
+          "y": 739.0
+        }
+      },
+      "id": "m181_1_handle_left_outer",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Small lug is seen obliquely; only its visible external contour is traced, with no hidden attachment inferred.",
+      "visible": true
+    },
+    {
+      "category": "Uncertain",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 179.0,
+              "y": 754.0
+            },
+            "control2": {
+              "x": 174.0,
+              "y": 761.0
+            },
+            "end": {
+              "x": 175.0,
+              "y": 769.0
+            }
+          },
+          {
+            "control1": {
+              "x": 176.0,
+              "y": 775.0
+            },
+            "control2": {
+              "x": 179.0,
+              "y": 779.0
+            },
+            "end": {
+              "x": 183.0,
+              "y": 781.0
+            }
+          }
+        ],
+        "start": {
+          "x": 187.0,
+          "y": 752.0
+        }
+      },
+      "id": "m181_1_handle_left_inner_visible",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Dark internal curve may be shadow rather than a through-hole; dashed pending expert review.",
+      "visible": true
+    },
+    {
+      "category": "Profile",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 184.0,
+              "y": 831.0
+            },
+            "control2": {
+              "x": 184.0,
+              "y": 878.0
+            },
+            "end": {
+              "x": 188.0,
+              "y": 921.0
+            }
+          },
+          {
+            "control1": {
+              "x": 193.0,
+              "y": 978.0
+            },
+            "control2": {
+              "x": 207.0,
+              "y": 1027.0
+            },
+            "end": {
+              "x": 230.0,
+              "y": 1070.0
+            }
+          },
+          {
+            "control1": {
+              "x": 254.0,
+              "y": 1114.0
+            },
+            "control2": {
+              "x": 292.0,
+              "y": 1153.0
+            },
+            "end": {
+              "x": 333.0,
+              "y": 1180.0
+            }
+          },
+          {
+            "control1": {
+              "x": 351.0,
+              "y": 1191.0
+            },
+            "control2": {
+              "x": 367.0,
+              "y": 1198.0
+            },
+            "end": {
+              "x": 382.0,
+              "y": 1202.0
+            }
+          }
+        ],
+        "start": {
+          "x": 188.0,
+          "y": 790.0
+        }
+      },
+      "id": "m181_1_profile_left_lower_body",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Profile",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 715.0,
+              "y": 272.0
+            },
+            "control2": {
+              "x": 705.0,
+              "y": 319.0
+            },
+            "end": {
+              "x": 692.0,
+              "y": 339.0
+            }
+          },
+          {
+            "control1": {
+              "x": 685.0,
+              "y": 347.0
+            },
+            "control2": {
+              "x": 672.0,
+              "y": 349.0
+            },
+            "end": {
+              "x": 658.0,
+              "y": 349.0
+            }
+          },
+          {
+            "control1": {
+              "x": 653.0,
+              "y": 379.0
+            },
+            "control2": {
+              "x": 652.0,
+              "y": 418.0
+            },
+            "end": {
+              "x": 654.0,
+              "y": 442.0
+            }
+          },
+          {
+            "control1": {
+              "x": 655.0,
+              "y": 461.0
+            },
+            "control2": {
+              "x": 669.0,
+              "y": 477.0
+            },
+            "end": {
+              "x": 687.0,
+              "y": 493.0
+            }
+          },
+          {
+            "control1": {
+              "x": 718.0,
+              "y": 521.0
+            },
+            "control2": {
+              "x": 746.0,
+              "y": 558.0
+            },
+            "end": {
+              "x": 770.0,
+              "y": 594.0
+            }
+          },
+          {
+            "control1": {
+              "x": 797.0,
+              "y": 637.0
+            },
+            "control2": {
+              "x": 818.0,
+              "y": 682.0
+            },
+            "end": {
+              "x": 831.0,
+              "y": 716.0
+            }
+          },
+          {
+            "control1": {
+              "x": 835.0,
+              "y": 724.0
+            },
+            "control2": {
+              "x": 838.0,
+              "y": 728.0
+            },
+            "end": {
+              "x": 843.0,
+              "y": 732.0
+            }
+          }
+        ],
+        "start": {
+          "x": 722.0,
+          "y": 240.0
+        }
+      },
+      "id": "m181_1_profile_right_upper",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Handle",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 852.0,
+              "y": 727.0
+            },
+            "control2": {
+              "x": 861.0,
+              "y": 731.0
+            },
+            "end": {
+              "x": 865.0,
+              "y": 741.0
+            }
+          },
+          {
+            "control1": {
+              "x": 870.0,
+              "y": 751.0
+            },
+            "control2": {
+              "x": 864.0,
+              "y": 763.0
+            },
+            "end": {
+              "x": 855.0,
+              "y": 770.0
+            }
+          },
+          {
+            "control1": {
+              "x": 850.0,
+              "y": 774.0
+            },
+            "control2": {
+              "x": 846.0,
+              "y": 773.0
+            },
+            "end": {
+              "x": 843.0,
+              "y": 769.0
+            }
+          }
+        ],
+        "start": {
+          "x": 843.0,
+          "y": 732.0
+        }
+      },
+      "id": "m181_1_handle_right_outer",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Small lug is seen obliquely; visible external contour only, with no hidden attachment inferred.",
+      "visible": true
+    },
+    {
+      "category": "Profile",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 849.0,
+              "y": 801.0
+            },
+            "control2": {
+              "x": 854.0,
+              "y": 843.0
+            },
+            "end": {
+              "x": 854.0,
+              "y": 881.0
+            }
+          },
+          {
+            "control1": {
+              "x": 854.0,
+              "y": 937.0
+            },
+            "control2": {
+              "x": 845.0,
+              "y": 990.0
+            },
+            "end": {
+              "x": 827.0,
+              "y": 1037.0
+            }
+          },
+          {
+            "control1": {
+              "x": 807.0,
+              "y": 1083.0
+            },
+            "control2": {
+              "x": 777.0,
+              "y": 1122.0
+            },
+            "end": {
+              "x": 742.0,
+              "y": 1153.0
+            }
+          },
+          {
+            "control1": {
+              "x": 710.0,
+              "y": 1180.0
+            },
+            "control2": {
+              "x": 681.0,
+              "y": 1194.0
+            },
+            "end": {
+              "x": 665.0,
+              "y": 1201.0
+            }
+          }
+        ],
+        "start": {
+          "x": 843.0,
+          "y": 769.0
+        }
+      },
+      "id": "m181_1_profile_right_lower_body",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Detail",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 440.0,
+              "y": 1212.0
+            },
+            "control2": {
+              "x": 493.0,
+              "y": 1214.0
+            },
+            "end": {
+              "x": 548.0,
+              "y": 1212.0
+            }
+          },
+          {
+            "control1": {
+              "x": 596.0,
+              "y": 1211.0
+            },
+            "control2": {
+              "x": 636.0,
+              "y": 1207.0
+            },
+            "end": {
+              "x": 665.0,
+              "y": 1201.0
+            }
+          }
+        ],
+        "start": {
+          "x": 382.0,
+          "y": 1202.0
+        }
+      },
+      "id": "m181_1_body_foot_junction",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Junction is partly obscured by restoration and abrasion; trace follows the visible lower body edge.",
+      "visible": true
+    },
+    {
+      "category": "Profile",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 380.0,
+              "y": 1230.0
+            },
+            "control2": {
+              "x": 376.0,
+              "y": 1262.0
+            },
+            "end": {
+              "x": 371.0,
+              "y": 1296.0
+            }
+          },
+          {
+            "control1": {
+              "x": 364.0,
+              "y": 1341.0
+            },
+            "control2": {
+              "x": 359.0,
+              "y": 1396.0
+            },
+            "end": {
+              "x": 356.0,
+              "y": 1445.0
+            }
+          },
+          {
+            "control1": {
+              "x": 355.0,
+              "y": 1455.0
+            },
+            "control2": {
+              "x": 355.0,
+              "y": 1464.0
+            },
+            "end": {
+              "x": 359.0,
+              "y": 1469.0
+            }
+          }
+        ],
+        "start": {
+          "x": 382.0,
+          "y": 1202.0
+        }
+      },
+      "id": "m181_1_foot_left_profile",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Profile",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 671.0,
+              "y": 1241.0
+            },
+            "control2": {
+              "x": 682.0,
+              "y": 1281.0
+            },
+            "end": {
+              "x": 692.0,
+              "y": 1322.0
+            }
+          },
+          {
+            "control1": {
+              "x": 704.0,
+              "y": 1368.0
+            },
+            "control2": {
+              "x": 711.0,
+              "y": 1416.0
+            },
+            "end": {
+              "x": 714.0,
+              "y": 1454.0
+            }
+          },
+          {
+            "control1": {
+              "x": 716.0,
+              "y": 1462.0
+            },
+            "control2": {
+              "x": 714.0,
+              "y": 1468.0
+            },
+            "end": {
+              "x": 708.0,
+              "y": 1470.0
+            }
+          }
+        ],
+        "start": {
+          "x": 665.0,
+          "y": 1201.0
+        }
+      },
+      "id": "m181_1_foot_right_profile",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Detail",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 421.0,
+              "y": 1474.0
+            },
+            "control2": {
+              "x": 484.0,
+              "y": 1474.0
+            },
+            "end": {
+              "x": 548.0,
+              "y": 1473.0
+            }
+          },
+          {
+            "control1": {
+              "x": 607.0,
+              "y": 1474.0
+            },
+            "control2": {
+              "x": 665.0,
+              "y": 1472.0
+            },
+            "end": {
+              "x": 708.0,
+              "y": 1470.0
+            }
+          }
+        ],
+        "start": {
+          "x": 359.0,
+          "y": 1469.0
+        }
+      },
+      "id": "m181_1_foot_base_edge",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Detail",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 394.0,
+              "y": 249.0
+            },
+            "control2": {
+              "x": 454.0,
+              "y": 247.0
+            },
+            "end": {
+              "x": 511.0,
+              "y": 249.0
+            }
+          },
+          {
+            "control1": {
+              "x": 574.0,
+              "y": 251.0
+            },
+            "control2": {
+              "x": 649.0,
+              "y": 247.0
+            },
+            "end": {
+              "x": 716.0,
+              "y": 247.0
+            }
+          }
+        ],
+        "start": {
+          "x": 340.0,
+          "y": 247.0
+        }
+      },
+      "id": "m181_1_rim_front_edge",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Front lip trace is interrupted visually by repair; no section thickness is reconstructed.",
+      "visible": true
+    },
+    {
+      "category": "Detail",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 422.0,
+              "y": 350.0
+            },
+            "control2": {
+              "x": 492.0,
+              "y": 350.0
+            },
+            "end": {
+              "x": 553.0,
+              "y": 349.0
+            }
+          },
+          {
+            "control1": {
+              "x": 608.0,
+              "y": 349.0
+            },
+            "control2": {
+              "x": 650.0,
+              "y": 348.0
+            },
+            "end": {
+              "x": 684.0,
+              "y": 345.0
+            }
+          }
+        ],
+        "start": {
+          "x": 357.0,
+          "y": 345.0
+        }
+      },
+      "id": "m181_1_rim_lower_boundary",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 405.0,
+              "y": 326.0
+            },
+            "control2": {
+              "x": 466.0,
+              "y": 329.0
+            },
+            "end": {
+              "x": 525.0,
+              "y": 327.0
+            }
+          },
+          {
+            "control1": {
+              "x": 587.0,
+              "y": 326.0
+            },
+            "control2": {
+              "x": 647.0,
+              "y": 324.0
+            },
+            "end": {
+              "x": 699.0,
+              "y": 318.0
+            }
+          }
+        ],
+        "start": {
+          "x": 348.0,
+          "y": 319.0
+        }
+      },
+      "id": "m181_1_rim_paint_lower_edge",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Faded red-painted band; lower edge is discontinuous and approximate, not a reconstruction through losses.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 438.0,
+              "y": 405.0
+            },
+            "control2": {
+              "x": 502.0,
+              "y": 407.0
+            },
+            "end": {
+              "x": 557.0,
+              "y": 405.0
+            }
+          },
+          {
+            "control1": {
+              "x": 597.0,
+              "y": 403.0
+            },
+            "control2": {
+              "x": 628.0,
+              "y": 403.0
+            },
+            "end": {
+              "x": 653.0,
+              "y": 405.0
+            }
+          }
+        ],
+        "start": {
+          "x": 374.0,
+          "y": 402.0
+        }
+      },
+      "id": "m181_1_neck_paint_upper_edge",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Faded red-painted band; upper edge is uncertain where pigment is abraded.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 434.0,
+              "y": 435.0
+            },
+            "control2": {
+              "x": 495.0,
+              "y": 436.0
+            },
+            "end": {
+              "x": 552.0,
+              "y": 433.0
+            }
+          },
+          {
+            "control1": {
+              "x": 594.0,
+              "y": 431.0
+            },
+            "control2": {
+              "x": 625.0,
+              "y": 430.0
+            },
+            "end": {
+              "x": 652.0,
+              "y": 430.0
+            }
+          }
+        ],
+        "start": {
+          "x": 374.0,
+          "y": 431.0
+        }
+      },
+      "id": "m181_1_neck_paint_lower_edge",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Faded red-painted band; lower edge is uncertain where pigment is abraded.",
+      "visible": true
+    },
+    {
+      "category": "Uncertain",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 318.0,
+              "y": 998.0
+            },
+            "control2": {
+              "x": 381.0,
+              "y": 1000.0
+            },
+            "end": {
+              "x": 443.0,
+              "y": 1002.0
+            }
+          }
+        ],
+        "start": {
+          "x": 253.0,
+          "y": 995.0
+        }
+      },
+      "id": "m181_1_body_paint_trace",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Only the visible painted trace left of the central repair is traced; the repair gap from approximately x=443 to x=553 is intentionally left blank.",
+      "visible": true
+    },
+    {
+      "category": "Uncertain",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 604.0,
+              "y": 1005.0
+            },
+            "control2": {
+              "x": 663.0,
+              "y": 1003.0
+            },
+            "end": {
+              "x": 714.0,
+              "y": 1000.0
+            }
+          },
+          {
+            "control1": {
+              "x": 759.0,
+              "y": 996.0
+            },
+            "control2": {
+              "x": 795.0,
+              "y": 992.0
+            },
+            "end": {
+              "x": 823.0,
+              "y": 987.0
+            }
+          }
+        ],
+        "start": {
+          "x": 553.0,
+          "y": 1003.0
+        }
+      },
+      "id": "m181_1_body_paint_trace_right",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Only the visible painted trace right of the central repair is traced; no line bridges the central restoration gap.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 430.0,
+              "y": 1256.0
+            },
+            "control2": {
+              "x": 485.0,
+              "y": 1259.0
+            },
+            "end": {
+              "x": 540.0,
+              "y": 1258.0
+            }
+          },
+          {
+            "control1": {
+              "x": 592.0,
+              "y": 1257.0
+            },
+            "control2": {
+              "x": 638.0,
+              "y": 1254.0
+            },
+            "end": {
+              "x": 678.0,
+              "y": 1250.0
+            }
+          }
+        ],
+        "start": {
+          "x": 377.0,
+          "y": 1254.0
+        }
+      },
+      "id": "m181_1_foot_paint_lower_edge",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Lower edge of visible red-painted foot band is partly obscured by white restoration.",
+      "visible": true
+    }
+  ],
+  "layers": [
+    {
+      "category": "Profile",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 2.2
+      },
+      "visible": true,
+      "z_order": 10
+    },
+    {
+      "category": "Handle",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 2.0
+      },
+      "visible": true,
+      "z_order": 20
+    },
+    {
+      "category": "Detail",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.6
+      },
+      "visible": true,
+      "z_order": 30
+    },
+    {
+      "category": "Decoration",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 0.9,
+        "stroke": "#222222",
+        "stroke_width": 1.5
+      },
+      "visible": true,
+      "z_order": 40
+    },
+    {
+      "category": "Uncertain",
+      "style": {
+        "dasharray": [
+          8.0,
+          6.0
+        ],
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 0.8,
+        "stroke": "#444444",
+        "stroke_width": 1.5
+      },
+      "visible": true,
+      "z_order": 50
+    }
+  ],
+  "metadata": {
+    "approval_boundary": "All elements pending archaeological review.",
+    "human_approved": "false",
+    "input_isolation": "Only the specified photograph and generic archdraw package were read.",
+    "omissions": "No cracks, restoration fills, hidden interior/back/section, dimensions, scale bar, or invisible attachments.",
+    "sample_id": "M181_1",
+    "workflow": "independent_blind_photo_to_vector_r1"
+  },
+  "parent_revision": null,
+  "scene_id": "M181_1_scene",
+  "scene_revision": 1,
+  "schema_version": "1.0",
+  "source": {
+    "citation": "M181_1 blind input photograph only",
+    "evidence_type": "photograph",
+    "sha256": "6fd709b77a704b356dd3f8a042ee64e895d9050af4af123439668d0a64d8f5a5",
+    "uri": "artifact://cc24d32f-c79e-438d-8d5d-a1f9fb285db9"
+  }
+}

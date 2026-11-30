@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "check_id": "layers",
+      "evidence": {
+        "order": "Symmetry_Line,Diameter,Profile,Profile_Mirrored,Running_Element,Running_Element_Mirrored,Decoration,Application,Handle,Prospectus,Detail,Uncertain"
+      },
+      "message": "12 deterministic layers; 6 elements",
+      "status": "pass"
+    },
+    {
+      "check_id": "canvas_bounds",
+      "evidence": {
+        "elements": ""
+      },
+      "message": "All geometry coordinates are within canvas",
+      "status": "pass"
+    },
+    {
+      "check_id": "closure_inventory",
+      "evidence": {
+        "closed": "damage_01"
+      },
+      "message": "1 explicitly closed elements; open profiles are not auto-closed",
+      "status": "pass"
+    },
+    {
+      "check_id": "mirror_geometry",
+      "evidence": {
+        "max_error": "0.0",
+        "missing_sources": ""
+      },
+      "message": "Mirrored geometry checked against source",
+      "status": "pass"
+    },
+    {
+      "check_id": "svg_parse",
+      "evidence": {},
+      "message": "SVG XML and 2 Bézier paths parsed successfully",
+      "status": "pass"
+    },
+    {
+      "check_id": "png_render",
+      "evidence": {},
+      "message": "PNG is valid and nonblank: 1200x1200",
+      "status": "pass"
+    },
+    {
+      "check_id": "source_provenance",
+      "evidence": {},
+      "message": "Source SHA-256 recorded",
+      "status": "pass"
+    },
+    {
+      "check_id": "model_suggestions",
+      "evidence": {
+        "model": "damage_01",
+        "pending": "profile_left,axis,neck_left,damage_01,profile_right,neck_right"
+      },
+      "message": "Model/pending elements require expert review",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "uncertainty",
+      "evidence": {
+        "elements": "damage_01"
+      },
+      "message": "Uncertain areas must remain explicitly marked",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "measurement_accuracy",
+      "evidence": {},
+      "message": "Pixel/vector checks cannot verify measured dimensions or scale",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "archaeological_semantics",
+      "evidence": {},
+      "message": "A qualified archaeologist must verify topology, completeness and drawing conventions",
+      "status": "manual_review"
+    }
+  ],
+  "overall_status": "manual_review",
+  "scene_id": "synthetic_vessel",
+  "scene_revision": 2
+}

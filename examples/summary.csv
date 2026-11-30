@@ -1,0 +1,6 @@
+﻿sample_id,object,layers,elements,png_size,qa_status,fail_checks
+M95_4,陶锺,8,25,1071×1600,manual_review,0
+M122_78,陶锺,4,21,1071×1600,manual_review,0
+M180_13,陶鼎,7,28,1600×1067,manual_review,0
+M181_1,陶钫,5,20,1067×1600,manual_review,0
+M77_2,陶蒜头壶,4,8,1071×1600,manual_review,0

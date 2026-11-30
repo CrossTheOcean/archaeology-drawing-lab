@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "check_id": "layers",
+      "evidence": {
+        "order": "Profile,Detail,Decoration,Uncertain"
+      },
+      "message": "4 deterministic layers; 21 elements",
+      "status": "pass"
+    },
+    {
+      "check_id": "canvas_bounds",
+      "evidence": {
+        "elements": ""
+      },
+      "message": "All geometry coordinates are within canvas",
+      "status": "pass"
+    },
+    {
+      "check_id": "closure_inventory",
+      "evidence": {
+        "closed": "M122_78_rim_outer,M122_78_rim_inner_visible,M122_78_right_feature_uncertain"
+      },
+      "message": "3 explicitly closed elements; open profiles are not auto-closed",
+      "status": "pass"
+    },
+    {
+      "check_id": "mirror_geometry",
+      "evidence": {
+        "max_error": "",
+        "missing_sources": ""
+      },
+      "message": "No mirrored geometry",
+      "status": "not_applicable"
+    },
+    {
+      "check_id": "svg_parse",
+      "evidence": {},
+      "message": "SVG XML and 21 Bézier paths parsed successfully",
+      "status": "pass"
+    },
+    {
+      "check_id": "png_render",
+      "evidence": {},
+      "message": "PNG is valid and nonblank: 1071x1600",
+      "status": "pass"
+    },
+    {
+      "check_id": "source_provenance",
+      "evidence": {},
+      "message": "Source SHA-256 recorded",
+      "status": "pass"
+    },
+    {
+      "check_id": "model_suggestions",
+      "evidence": {
+        "model": "",
+        "pending": "M122_78_rim_outer,M122_78_rim_inner_visible,M122_78_profile_left,M122_78_profile_right,M122_78_foot_base_visible,M122_78_neck_band_upper,M122_78_neck_band_lower,M122_78_shoulder_groove_01,M122_78_shoulder_groove_02,M122_78_shoulder_groove_03,M122_78_belly_groove_01_main,M122_78_belly_groove_02_main,M122_78_belly_groove_03_main,M122_78_belly_groove_01_right,M122_78_belly_groove_02_right,M122_78_belly_groove_03_right,M122_78_lower_body_foot_ridge,M122_78_foot_groove_01,M122_78_foot_groove_02,M122_78_foot_groove_03,M122_78_right_feature_uncertain"
+      },
+      "message": "Model/pending elements require expert review",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "uncertainty",
+      "evidence": {
+        "elements": "M122_78_rim_outer,M122_78_rim_inner_visible,M122_78_profile_right,M122_78_shoulder_groove_01,M122_78_shoulder_groove_02,M122_78_shoulder_groove_03,M122_78_belly_groove_01_main,M122_78_belly_groove_02_main,M122_78_belly_groove_03_main,M122_78_belly_groove_01_right,M122_78_belly_groove_02_right,M122_78_belly_groove_03_right,M122_78_lower_body_foot_ridge,M122_78_foot_groove_01,M122_78_foot_groove_02,M122_78_foot_groove_03,M122_78_right_feature_uncertain"
+      },
+      "message": "Uncertain areas must remain explicitly marked",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "measurement_accuracy",
+      "evidence": {},
+      "message": "Pixel/vector checks cannot verify measured dimensions or scale",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "archaeological_semantics",
+      "evidence": {},
+      "message": "A qualified archaeologist must verify topology, completeness and drawing conventions",
+      "status": "manual_review"
+    }
+  ],
+  "overall_status": "manual_review",
+  "scene_id": "M122_78",
+  "scene_revision": 1
+}

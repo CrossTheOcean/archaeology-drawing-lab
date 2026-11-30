@@ -1,0 +1,15 @@
+{
+  "author": "test",
+  "human_approved": false,
+  "note": "Synthetic test fixture; hide uncertain region without real human approval",
+  "operations": [
+    {
+      "element_id": "damage_01",
+      "op": "set_visibility",
+      "visible": false
+    }
+  ],
+  "revision_id": "offline_hide_uncertain",
+  "schema_version": "1.0",
+  "target_scene_revision": 2
+}

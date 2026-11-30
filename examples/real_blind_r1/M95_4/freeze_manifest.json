@@ -1,0 +1,37 @@
+{
+  "sample_id": "M95_4",
+  "revision": 1,
+  "ground_truth_revealed_before_freeze": false,
+  "files": [
+    {
+      "filename": "M95_4_scene_r1.json",
+      "version_id": "82941c01-3dc4-49a5-b82f-7522a4059c88",
+      "sha256": "7e649c2c12dcb012bc53293f6211b4c0c928c8adda01530f7d0954d0acbca408",
+      "bytes": 39381
+    },
+    {
+      "filename": "M95_4_scene_r1.svg",
+      "version_id": "be2522a5-8776-43ad-9116-715fdb529466",
+      "sha256": "f7e9afad14c42845ef68fb5c6895d10790c90fb9e0e546eb7d4863194bc6ab4b",
+      "bytes": 11686
+    },
+    {
+      "filename": "M95_4_scene_r1.png",
+      "version_id": "3fe1ae95-7287-4e99-a245-2187d8acabec",
+      "sha256": "abf50d4046285d518cd5ef70e59022c7e75714866ab5e6594f6fdd37ddb095c2",
+      "bytes": 92074
+    },
+    {
+      "filename": "M95_4_qa_r1.json",
+      "version_id": "eca00b61-2579-4af2-8e39-8bcc19786c76",
+      "sha256": "d992a3dea06f4e8ff49c4a1aba66d761ed092a474e02f5d443fe29daa1ebfc95",
+      "bytes": 3575
+    },
+    {
+      "filename": "M95_4_blind_notes.md",
+      "version_id": "5adbfa76-ba9b-4ead-bab6-88c272e4796d",
+      "sha256": "e8ff05a04c7f6bd644910f3302fb51b4c31a6b2ff65a45f8a90a5ab9b6db607d",
+      "bytes": 4959
+    }
+  ]
+}

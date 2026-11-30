@@ -1,0 +1,31 @@
+{
+  "approval_boundary": "Automatic checks do not replace archaeological or measurement review.",
+  "created_at_utc": "2026-11-17T07:45:32.583114+00:00",
+  "human_approved": false,
+  "input_scene": "<project-root>/samples/synthetic/scene_r1.json",
+  "input_scene_sha256": "2793c01d9eb3d60e08559bceca4d44a80255c3af9afd261e1bf7e270200ce157",
+  "output_scene": "samples/output/verified/round2/synthetic_vessel_r2.json",
+  "output_scene_sha256": "b66090bf72ebbb268edcf9c081cd64e9adcb8c96d46570b49648050acb213a5b",
+  "parameters": {
+    "scale": "2.0"
+  },
+  "parent_revision": 1,
+  "png": "samples/output/verified/round2/synthetic_vessel_r2.png",
+  "png_sha256": "0ffa8833dce61b17e9078e2d2c9ca2b285afc04aff8e1db7356b476f37f52f7f",
+  "qa_status": "manual_review",
+  "revision_author": "offline",
+  "revision_file": "<project-root>/samples/synthetic/revision_r1_to_r2.json",
+  "revision_file_sha256": "2ea5710d4e82e9facf8eb9a6e6a0a3fdd6c5a7a1380db693b2ec091bf68a078d",
+  "revision_id": "offline_shift_neck",
+  "scene_hash": "849898767003753b1d7f50c19e66aab9a38d7af07723b777866304bd53641c81",
+  "scene_id": "synthetic_vessel",
+  "scene_revision": 2,
+  "software": {
+    "Pillow": "13.0.0",
+    "archdraw": "0.1.0",
+    "cairosvg": "2.9.1",
+    "pydantic": "2.14.3"
+  },
+  "svg": "samples/output/verified/round2/synthetic_vessel_r2.svg",
+  "svg_sha256": "6bed4c4ffc561590e339c077d0e337d75bbe450836b195328e181fabf6ff92c6"
+}

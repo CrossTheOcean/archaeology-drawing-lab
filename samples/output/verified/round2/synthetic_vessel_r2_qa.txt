@@ -1,0 +1,17 @@
+Scene: synthetic_vessel
+Revision: 2
+Overall: manual_review
+
+[pass] layers: 12 deterministic layers; 6 elements
+[pass] canvas_bounds: All geometry coordinates are within canvas
+[pass] closure_inventory: 1 explicitly closed elements; open profiles are not auto-closed
+[pass] mirror_geometry: Mirrored geometry checked against source
+[pass] svg_parse: SVG XML and 2 Bézier paths parsed successfully
+[pass] png_render: PNG is valid and nonblank: 1200x1200
+[pass] source_provenance: Source SHA-256 recorded
+[manual_review] model_suggestions: Model/pending elements require expert review
+[manual_review] uncertainty: Uncertain areas must remain explicitly marked
+[manual_review] measurement_accuracy: Pixel/vector checks cannot verify measured dimensions or scale
+[manual_review] archaeological_semantics: A qualified archaeologist must verify topology, completeness and drawing conventions
+
+manual_review is not a failure and must never be reported as automatic archaeological approval.

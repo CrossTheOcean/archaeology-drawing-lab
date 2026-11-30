@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "check_id": "layers",
+      "evidence": {
+        "order": "Prospectus,Profile,Decoration,Detail"
+      },
+      "message": "4 deterministic layers; 8 elements",
+      "status": "pass"
+    },
+    {
+      "check_id": "canvas_bounds",
+      "evidence": {
+        "elements": ""
+      },
+      "message": "All geometry coordinates are within canvas",
+      "status": "pass"
+    },
+    {
+      "check_id": "closure_inventory",
+      "evidence": {
+        "closed": "m77_2_mouth_outer_rim,m77_2_mouth_inner_opening"
+      },
+      "message": "2 explicitly closed elements; open profiles are not auto-closed",
+      "status": "pass"
+    },
+    {
+      "check_id": "mirror_geometry",
+      "evidence": {
+        "max_error": "",
+        "missing_sources": ""
+      },
+      "message": "No mirrored geometry",
+      "status": "not_applicable"
+    },
+    {
+      "check_id": "svg_parse",
+      "evidence": {},
+      "message": "SVG XML and 8 Bézier paths parsed successfully",
+      "status": "pass"
+    },
+    {
+      "check_id": "png_render",
+      "evidence": {},
+      "message": "PNG is valid and nonblank: 1071x1600",
+      "status": "pass"
+    },
+    {
+      "check_id": "source_provenance",
+      "evidence": {},
+      "message": "Source SHA-256 recorded",
+      "status": "pass"
+    },
+    {
+      "check_id": "model_suggestions",
+      "evidence": {
+        "model": "m77_2_mouth_outer_rim,m77_2_mouth_inner_opening,m77_2_profile_left,m77_2_profile_right,m77_2_foot_base_front,m77_2_foot_upper_junction,m77_2_neck_cord_upper,m77_2_neck_cord_lower",
+        "pending": "m77_2_mouth_outer_rim,m77_2_mouth_inner_opening,m77_2_profile_left,m77_2_profile_right,m77_2_foot_base_front,m77_2_foot_upper_junction,m77_2_neck_cord_upper,m77_2_neck_cord_lower"
+      },
+      "message": "Model/pending elements require expert review",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "uncertainty",
+      "evidence": {
+        "elements": "m77_2_mouth_outer_rim,m77_2_mouth_inner_opening,m77_2_profile_left,m77_2_profile_right,m77_2_foot_base_front,m77_2_foot_upper_junction,m77_2_neck_cord_upper,m77_2_neck_cord_lower"
+      },
+      "message": "Uncertain areas must remain explicitly marked",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "measurement_accuracy",
+      "evidence": {},
+      "message": "Pixel/vector checks cannot verify measured dimensions or scale",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "archaeological_semantics",
+      "evidence": {},
+      "message": "A qualified archaeologist must verify topology, completeness and drawing conventions",
+      "status": "manual_review"
+    }
+  ],
+  "overall_status": "manual_review",
+  "scene_id": "M77_2",
+  "scene_revision": 1
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "sample_id": "M95_4",
+    "object": "陶锺",
+    "layers": 8,
+    "elements": 25,
+    "png_size": "1071×1600",
+    "qa_status": "manual_review",
+    "fail_checks": 0
+  },
+  {
+    "sample_id": "M122_78",
+    "object": "陶锺",
+    "layers": 4,
+    "elements": 21,
+    "png_size": "1071×1600",
+    "qa_status": "manual_review",
+    "fail_checks": 0
+  },
+  {
+    "sample_id": "M180_13",
+    "object": "陶鼎",
+    "layers": 7,
+    "elements": 28,
+    "png_size": "1600×1067",
+    "qa_status": "manual_review",
+    "fail_checks": 0
+  },
+  {
+    "sample_id": "M181_1",
+    "object": "陶钫",
+    "layers": 5,
+    "elements": 20,
+    "png_size": "1067×1600",
+    "qa_status": "manual_review",
+    "fail_checks": 0
+  },
+  {
+    "sample_id": "M77_2",
+    "object": "陶蒜头壶",
+    "layers": 4,
+    "elements": 8,
+    "png_size": "1071×1600",
+    "qa_status": "manual_review",
+    "fail_checks": 0
+  }
+]

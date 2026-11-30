@@ -1,0 +1,177 @@
+[
+  {
+    "sample_id": "M95_4",
+    "filename": "M95_4_scene_r1.json",
+    "version_id": "82941c01-3dc4-49a5-b82f-7522a4059c88",
+    "sha256": "7e649c2c12dcb012bc53293f6211b4c0c928c8adda01530f7d0954d0acbca408",
+    "bytes": 39381
+  },
+  {
+    "sample_id": "M95_4",
+    "filename": "M95_4_scene_r1.svg",
+    "version_id": "be2522a5-8776-43ad-9116-715fdb529466",
+    "sha256": "f7e9afad14c42845ef68fb5c6895d10790c90fb9e0e546eb7d4863194bc6ab4b",
+    "bytes": 11686
+  },
+  {
+    "sample_id": "M95_4",
+    "filename": "M95_4_scene_r1.png",
+    "version_id": "3fe1ae95-7287-4e99-a245-2187d8acabec",
+    "sha256": "abf50d4046285d518cd5ef70e59022c7e75714866ab5e6594f6fdd37ddb095c2",
+    "bytes": 92074
+  },
+  {
+    "sample_id": "M95_4",
+    "filename": "M95_4_qa_r1.json",
+    "version_id": "eca00b61-2579-4af2-8e39-8bcc19786c76",
+    "sha256": "d992a3dea06f4e8ff49c4a1aba66d761ed092a474e02f5d443fe29daa1ebfc95",
+    "bytes": 3575
+  },
+  {
+    "sample_id": "M95_4",
+    "filename": "M95_4_blind_notes.md",
+    "version_id": "5adbfa76-ba9b-4ead-bab6-88c272e4796d",
+    "sha256": "e8ff05a04c7f6bd644910f3302fb51b4c31a6b2ff65a45f8a90a5ab9b6db607d",
+    "bytes": 4959
+  },
+  {
+    "sample_id": "M122_78",
+    "filename": "M122_78_scene_r1.json",
+    "version_id": "e6c4aed9-dffc-4a28-bc6e-534482e74cef",
+    "sha256": "ad533a37bb4f5e76190b1c22768636c6691246529f047fe8a06cd745997fbc8e",
+    "bytes": 27219
+  },
+  {
+    "sample_id": "M122_78",
+    "filename": "M122_78_scene_r1.svg",
+    "version_id": "9f3c79e5-ec9d-4809-b174-abe303a83c91",
+    "sha256": "6975b0691f5a71541d2a0b612ea914c9fbc01f0dcc008254fa35c3e8f3ff6ab0",
+    "bytes": 8919
+  },
+  {
+    "sample_id": "M122_78",
+    "filename": "M122_78_scene_r1.png",
+    "version_id": "29bc3749-d48b-4f1a-92ed-b9e24598f32a",
+    "sha256": "31f3da0902907d4f309f963ef04ed20a337e2bcd35d1b4e0f3a34aa6ac26b8ba",
+    "bytes": 94684
+  },
+  {
+    "sample_id": "M122_78",
+    "filename": "M122_78_qa_r1.json",
+    "version_id": "fa142571-d342-48ab-826b-b13ee7761763",
+    "sha256": "68c4318080c76ebc840f53fc212bfb496ce91b5b333120b3d478ce036098dd46",
+    "bytes": 3264
+  },
+  {
+    "sample_id": "M122_78",
+    "filename": "M122_78_blind_notes.md",
+    "version_id": "d79ec148-53d4-462d-9c96-90159486a980",
+    "sha256": "1c863739d47b2673c864dd1d65b120cf4f79f1cf6f62e8c443be9f4f723ad819",
+    "bytes": 4293
+  },
+  {
+    "sample_id": "M180_13",
+    "filename": "M180_13_scene_r1.json",
+    "version_id": "88945c8e-3e33-42f5-bb81-cdd3f6541ab8",
+    "sha256": "0b6b37df5ca1a5d13ce9f3e4184b13c07951f19239308ac6df93711bbcadcd26",
+    "bytes": 42590
+  },
+  {
+    "sample_id": "M180_13",
+    "filename": "M180_13_scene_r1.svg",
+    "version_id": "b7d826a5-d6a7-498a-852a-62dc2587ff70",
+    "sha256": "4848aac4f163526097bb4de4f0d371e034e3200a981882f97ed3d7d5b2e17561",
+    "bytes": 11150
+  },
+  {
+    "sample_id": "M180_13",
+    "filename": "M180_13_scene_r1.png",
+    "version_id": "800210ae-711b-4540-97d4-14bc6da33da8",
+    "sha256": "aa5d6e651a7a8062453afe62056389a1f6bc43ae6921207d25f2c245b404c897",
+    "bytes": 93034
+  },
+  {
+    "sample_id": "M180_13",
+    "filename": "M180_13_qa_r1.json",
+    "version_id": "a523d35f-c097-4f67-a61b-19d6a4bc73f7",
+    "sha256": "b1c11bad5dde11d24dfa8d9e3d1bd45a6796f068b66aa08f52f3ae391bd97a24",
+    "bytes": 3937
+  },
+  {
+    "sample_id": "M180_13",
+    "filename": "M180_13_blind_notes.md",
+    "version_id": "91defe80-129e-43a4-b577-164140bd7310",
+    "sha256": "c5794539ca1e95a3a40b9612144a2dcc2a027f7d3ad102e0e1435b1c87057fc5",
+    "bytes": 2928
+  },
+  {
+    "sample_id": "M181_1",
+    "filename": "M181_1_scene_r1.json",
+    "version_id": "577f6668-b69f-41a0-a172-ca66c3374dc2",
+    "sha256": "3e93f845cc19946742d04398bdec82f39b1feddb4fe5cdec2db603ed5aa16346",
+    "bytes": 30425
+  },
+  {
+    "sample_id": "M181_1",
+    "filename": "M181_1_scene_r1.svg",
+    "version_id": "94a25e88-8834-4828-b56a-d292a63d986b",
+    "sha256": "b75a82912c69a16155e792ab769af8378aa04727cd17429f154d8d96ac24a34e",
+    "bytes": 8827
+  },
+  {
+    "sample_id": "M181_1",
+    "filename": "M181_1_scene_r1.png",
+    "version_id": "9ef85074-49cd-4e01-8a95-fa5b02e325fe",
+    "sha256": "c88cac1ed82f3dfb50bd66f5d7d2c08a1732a3f90cb9eecd86324a3c8dd89ff4",
+    "bytes": 54881
+  },
+  {
+    "sample_id": "M181_1",
+    "filename": "M181_1_qa_r1.json",
+    "version_id": "13fb0fb9-b0dc-4b3d-ac57-b9327d5d74a4",
+    "sha256": "a9547c0565665c838018ede4ee8dd1fb40fa029af769548743be97c9d8ddb54a",
+    "bytes": 3591
+  },
+  {
+    "sample_id": "M181_1",
+    "filename": "M181_1_blind_notes.md",
+    "version_id": "8a957c66-b41c-4cae-a3c0-9d30869e2619",
+    "sha256": "610433abdf1057713fc995b3900dcd34488e4de7b38f612d42d685248917a1ce",
+    "bytes": 3959
+  },
+  {
+    "sample_id": "M77_2",
+    "filename": "M77_2_scene_r1.json",
+    "version_id": "fb75b8b3-1c5f-48d4-9f92-db69d28b7ef4",
+    "sha256": "36bdfeed2dcec1fed6bdb034193fe603de9a79d97fe73d83de2650f51d12e420",
+    "bytes": 16109
+  },
+  {
+    "sample_id": "M77_2",
+    "filename": "M77_2_scene_r1.svg",
+    "version_id": "8c61fc19-510d-4a2c-8344-dcb946114846",
+    "sha256": "1aeecf25d3f568d10acfab027e39115e3f156fa95084bff9991d407b40cecd6e",
+    "bytes": 4352
+  },
+  {
+    "sample_id": "M77_2",
+    "filename": "M77_2_scene_r1.png",
+    "version_id": "e1ed46a3-6503-46a6-9fc1-57d79ebd4133",
+    "sha256": "080527ad1537910f7ee64b60ff92efb6a5e3a04728ada8ad4080cb828783428d",
+    "bytes": 55086
+  },
+  {
+    "sample_id": "M77_2",
+    "filename": "M77_2_qa_r1.json",
+    "version_id": "ae2139b1-4d05-4033-92bd-c464a16f1b7a",
+    "sha256": "45c56873ff32086b5df26b95128a4faea2a84ced1d9cca907068861a50ef9257",
+    "bytes": 2764
+  },
+  {
+    "sample_id": "M77_2",
+    "filename": "M77_2_blind_notes.md",
+    "version_id": "0783221f-4e42-4a1b-b25a-6592345bbf84",
+    "sha256": "808a3665dc7f6b426424bdbb7a20ea48930f61ffb5995b4a8af8316bf05b7152",
+    "bytes": 2719
+  }
+]

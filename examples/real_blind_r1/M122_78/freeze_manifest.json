@@ -1,0 +1,37 @@
+{
+  "sample_id": "M122_78",
+  "revision": 1,
+  "ground_truth_revealed_before_freeze": false,
+  "files": [
+    {
+      "filename": "M122_78_scene_r1.json",
+      "version_id": "e6c4aed9-dffc-4a28-bc6e-534482e74cef",
+      "sha256": "ad533a37bb4f5e76190b1c22768636c6691246529f047fe8a06cd745997fbc8e",
+      "bytes": 27219
+    },
+    {
+      "filename": "M122_78_scene_r1.svg",
+      "version_id": "9f3c79e5-ec9d-4809-b174-abe303a83c91",
+      "sha256": "6975b0691f5a71541d2a0b612ea914c9fbc01f0dcc008254fa35c3e8f3ff6ab0",
+      "bytes": 8919
+    },
+    {
+      "filename": "M122_78_scene_r1.png",
+      "version_id": "29bc3749-d48b-4f1a-92ed-b9e24598f32a",
+      "sha256": "31f3da0902907d4f309f963ef04ed20a337e2bcd35d1b4e0f3a34aa6ac26b8ba",
+      "bytes": 94684
+    },
+    {
+      "filename": "M122_78_qa_r1.json",
+      "version_id": "fa142571-d342-48ab-826b-b13ee7761763",
+      "sha256": "68c4318080c76ebc840f53fc212bfb496ce91b5b333120b3d478ce036098dd46",
+      "bytes": 3264
+    },
+    {
+      "filename": "M122_78_blind_notes.md",
+      "version_id": "d79ec148-53d4-462d-9c96-90159486a980",
+      "sha256": "1c863739d47b2673c864dd1d65b120cf4f79f1cf6f62e8c443be9f4f723ad819",
+      "bytes": 4293
+    }
+  ]
+}

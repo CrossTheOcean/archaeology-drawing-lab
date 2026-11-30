@@ -1,0 +1,1215 @@
+{
+  "canvas": {
+    "coordinate_unit": "px",
+    "dpi": 300,
+    "height": 1600,
+    "physical_height": null,
+    "physical_width": null,
+    "scale_description": "unknown",
+    "width": 1071
+  },
+  "elements": [
+    {
+      "category": "Profile",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": true,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 365,
+              "y": 297
+            },
+            "control2": {
+              "x": 674,
+              "y": 296
+            },
+            "end": {
+              "x": 783,
+              "y": 319
+            }
+          },
+          {
+            "control1": {
+              "x": 680,
+              "y": 350
+            },
+            "control2": {
+              "x": 370,
+              "y": 360
+            },
+            "end": {
+              "x": 264,
+              "y": 321
+            }
+          }
+        ],
+        "start": {
+          "x": 264,
+          "y": 321
+        }
+      },
+      "id": "M122_78_rim_outer",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Chipped and worn lip traced as a smooth visible outline; no original missing profile reconstructed.",
+      "visible": true
+    },
+    {
+      "category": "Detail",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": true,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 400,
+              "y": 301
+            },
+            "control2": {
+              "x": 650,
+              "y": 299
+            },
+            "end": {
+              "x": 738,
+              "y": 317
+            }
+          },
+          {
+            "control1": {
+              "x": 650,
+              "y": 334
+            },
+            "control2": {
+              "x": 410,
+              "y": 338
+            },
+            "end": {
+              "x": 306,
+              "y": 318
+            }
+          }
+        ],
+        "start": {
+          "x": 306,
+          "y": 318
+        }
+      },
+      "id": "M122_78_rim_inner_visible",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Only the visible inner lip edge is traced; the unseen cavity and wall section are omitted.",
+      "visible": true
+    },
+    {
+      "category": "Profile",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 273,
+              "y": 350
+            },
+            "control2": {
+              "x": 287,
+              "y": 374
+            },
+            "end": {
+              "x": 291,
+              "y": 394
+            }
+          },
+          {
+            "control1": {
+              "x": 293,
+              "y": 407
+            },
+            "control2": {
+              "x": 303,
+              "y": 417
+            },
+            "end": {
+              "x": 321,
+              "y": 437
+            }
+          },
+          {
+            "control1": {
+              "x": 345,
+              "y": 465
+            },
+            "control2": {
+              "x": 361,
+              "y": 495
+            },
+            "end": {
+              "x": 365,
+              "y": 531
+            }
+          },
+          {
+            "control1": {
+              "x": 370,
+              "y": 576
+            },
+            "control2": {
+              "x": 362,
+              "y": 622
+            },
+            "end": {
+              "x": 342,
+              "y": 664
+            }
+          },
+          {
+            "control1": {
+              "x": 329,
+              "y": 692
+            },
+            "control2": {
+              "x": 310,
+              "y": 711
+            },
+            "end": {
+              "x": 282,
+              "y": 728
+            }
+          },
+          {
+            "control1": {
+              "x": 236,
+              "y": 753
+            },
+            "control2": {
+              "x": 202,
+              "y": 786
+            },
+            "end": {
+              "x": 180,
+              "y": 827
+            }
+          },
+          {
+            "control1": {
+              "x": 163,
+              "y": 858
+            },
+            "control2": {
+              "x": 155,
+              "y": 891
+            },
+            "end": {
+              "x": 158,
+              "y": 927
+            }
+          },
+          {
+            "control1": {
+              "x": 160,
+              "y": 982
+            },
+            "control2": {
+              "x": 180,
+              "y": 1045
+            },
+            "end": {
+              "x": 207,
+              "y": 1102
+            }
+          },
+          {
+            "control1": {
+              "x": 226,
+              "y": 1144
+            },
+            "control2": {
+              "x": 247,
+              "y": 1178
+            },
+            "end": {
+              "x": 260,
+              "y": 1213
+            }
+          },
+          {
+            "control1": {
+              "x": 266,
+              "y": 1254
+            },
+            "control2": {
+              "x": 254,
+              "y": 1303
+            },
+            "end": {
+              "x": 242,
+              "y": 1344
+            }
+          },
+          {
+            "control1": {
+              "x": 236,
+              "y": 1366
+            },
+            "control2": {
+              "x": 235,
+              "y": 1382
+            },
+            "end": {
+              "x": 252,
+              "y": 1394
+            }
+          }
+        ],
+        "start": {
+          "x": 264,
+          "y": 321
+        }
+      },
+      "id": "M122_78_profile_left",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Profile",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 773,
+              "y": 347
+            },
+            "control2": {
+              "x": 762,
+              "y": 374
+            },
+            "end": {
+              "x": 758,
+              "y": 392
+            }
+          },
+          {
+            "control1": {
+              "x": 758,
+              "y": 404
+            },
+            "control2": {
+              "x": 752,
+              "y": 415
+            },
+            "end": {
+              "x": 731,
+              "y": 435
+            }
+          },
+          {
+            "control1": {
+              "x": 708,
+              "y": 459
+            },
+            "control2": {
+              "x": 695,
+              "y": 493
+            },
+            "end": {
+              "x": 694,
+              "y": 533
+            }
+          },
+          {
+            "control1": {
+              "x": 692,
+              "y": 580
+            },
+            "control2": {
+              "x": 700,
+              "y": 627
+            },
+            "end": {
+              "x": 724,
+              "y": 668
+            }
+          },
+          {
+            "control1": {
+              "x": 741,
+              "y": 693
+            },
+            "control2": {
+              "x": 761,
+              "y": 710
+            },
+            "end": {
+              "x": 789,
+              "y": 729
+            }
+          },
+          {
+            "control1": {
+              "x": 836,
+              "y": 754
+            },
+            "control2": {
+              "x": 873,
+              "y": 791
+            },
+            "end": {
+              "x": 895,
+              "y": 835
+            }
+          },
+          {
+            "control1": {
+              "x": 911,
+              "y": 868
+            },
+            "control2": {
+              "x": 919,
+              "y": 903
+            },
+            "end": {
+              "x": 915,
+              "y": 943
+            }
+          },
+          {
+            "control1": {
+              "x": 910,
+              "y": 994
+            },
+            "control2": {
+              "x": 891,
+              "y": 1053
+            },
+            "end": {
+              "x": 862,
+              "y": 1110
+            }
+          },
+          {
+            "control1": {
+              "x": 841,
+              "y": 1151
+            },
+            "control2": {
+              "x": 820,
+              "y": 1181
+            },
+            "end": {
+              "x": 810,
+              "y": 1214
+            }
+          },
+          {
+            "control1": {
+              "x": 805,
+              "y": 1254
+            },
+            "control2": {
+              "x": 811,
+              "y": 1304
+            },
+            "end": {
+              "x": 824,
+              "y": 1347
+            }
+          },
+          {
+            "control1": {
+              "x": 828,
+              "y": 1358
+            },
+            "control2": {
+              "x": 835,
+              "y": 1368
+            },
+            "end": {
+              "x": 829,
+              "y": 1377
+            }
+          },
+          {
+            "control1": {
+              "x": 822,
+              "y": 1380
+            },
+            "control2": {
+              "x": 816,
+              "y": 1377
+            },
+            "end": {
+              "x": 813,
+              "y": 1388
+            }
+          },
+          {
+            "control1": {
+              "x": 811,
+              "y": 1398
+            },
+            "control2": {
+              "x": 797,
+              "y": 1404
+            },
+            "end": {
+              "x": 779,
+              "y": 1406
+            }
+          }
+        ],
+        "start": {
+          "x": 783,
+          "y": 319
+        }
+      },
+      "id": "M122_78_profile_right",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Minor right-foot chips follow visible silhouette only; damaged interior edges are not reconstructed.",
+      "visible": true
+    },
+    {
+      "category": "Profile",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 360,
+              "y": 1442
+            },
+            "control2": {
+              "x": 650,
+              "y": 1456
+            },
+            "end": {
+              "x": 779,
+              "y": 1406
+            }
+          }
+        ],
+        "start": {
+          "x": 252,
+          "y": 1394
+        }
+      },
+      "id": "M122_78_foot_base_visible",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 400,
+              "y": 421
+            },
+            "control2": {
+              "x": 650,
+              "y": 425
+            },
+            "end": {
+              "x": 759,
+              "y": 391
+            }
+          }
+        ],
+        "start": {
+          "x": 291,
+          "y": 391
+        }
+      },
+      "id": "M122_78_neck_band_upper",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 410,
+              "y": 435
+            },
+            "control2": {
+              "x": 640,
+              "y": 438
+            },
+            "end": {
+              "x": 745,
+              "y": 416
+            }
+          }
+        ],
+        "start": {
+          "x": 298,
+          "y": 414
+        }
+      },
+      "id": "M122_78_neck_band_lower",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 400,
+              "y": 775
+            },
+            "control2": {
+              "x": 650,
+              "y": 785
+            },
+            "end": {
+              "x": 766,
+              "y": 713
+            }
+          }
+        ],
+        "start": {
+          "x": 306,
+          "y": 710
+        }
+      },
+      "id": "M122_78_shoulder_groove_01",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Worn groove; position interpolated only along the visible front surface.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 390,
+              "y": 789
+            },
+            "control2": {
+              "x": 665,
+              "y": 807
+            },
+            "end": {
+              "x": 798,
+              "y": 738
+            }
+          }
+        ],
+        "start": {
+          "x": 270,
+          "y": 737
+        }
+      },
+      "id": "M122_78_shoulder_groove_02",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Worn groove; continuity beyond the photographed front surface is not inferred.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 390,
+              "y": 815
+            },
+            "control2": {
+              "x": 675,
+              "y": 830
+            },
+            "end": {
+              "x": 836,
+              "y": 760
+            }
+          }
+        ],
+        "start": {
+          "x": 247,
+          "y": 758
+        }
+      },
+      "id": "M122_78_shoulder_groove_03",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Faint and discontinuous in places; rendered as the visible frontal ridge.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 340,
+              "y": 965
+            },
+            "control2": {
+              "x": 680,
+              "y": 985
+            },
+            "end": {
+              "x": 855,
+              "y": 917
+            }
+          }
+        ],
+        "start": {
+          "x": 159,
+          "y": 895
+        }
+      },
+      "id": "M122_78_belly_groove_01_main",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Abraded line; traced only across the visible front surface.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 350,
+              "y": 1000
+            },
+            "control2": {
+              "x": 675,
+              "y": 1020
+            },
+            "end": {
+              "x": 856,
+              "y": 940
+            }
+          }
+        ],
+        "start": {
+          "x": 162,
+          "y": 921
+        }
+      },
+      "id": "M122_78_belly_groove_02_main",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Abraded line; traced only across the visible front surface.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 355,
+              "y": 1020
+            },
+            "control2": {
+              "x": 670,
+              "y": 1038
+            },
+            "end": {
+              "x": 854,
+              "y": 959
+            }
+          }
+        ],
+        "start": {
+          "x": 169,
+          "y": 944
+        }
+      },
+      "id": "M122_78_belly_groove_03_main",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Abraded line; traced only across the visible front surface.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 893,
+              "y": 913
+            },
+            "control2": {
+              "x": 905,
+              "y": 907
+            },
+            "end": {
+              "x": 913,
+              "y": 899
+            }
+          }
+        ],
+        "start": {
+          "x": 880,
+          "y": 913
+        }
+      },
+      "id": "M122_78_belly_groove_01_right",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Short visible groove beside the right feature; continuity behind that feature is not inferred.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 895,
+              "y": 930
+            },
+            "control2": {
+              "x": 906,
+              "y": 920
+            },
+            "end": {
+              "x": 914,
+              "y": 913
+            }
+          }
+        ],
+        "start": {
+          "x": 881,
+          "y": 929
+        }
+      },
+      "id": "M122_78_belly_groove_02_right",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Short visible groove beside the right feature; continuity behind that feature is not inferred.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 892,
+              "y": 945
+            },
+            "control2": {
+              "x": 904,
+              "y": 937
+            },
+            "end": {
+              "x": 911,
+              "y": 928
+            }
+          }
+        ],
+        "start": {
+          "x": 879,
+          "y": 944
+        }
+      },
+      "id": "M122_78_belly_groove_03_right",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Short visible groove beside the right feature; continuity behind that feature is not inferred.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 390,
+              "y": 1240
+            },
+            "control2": {
+              "x": 670,
+              "y": 1255
+            },
+            "end": {
+              "x": 811,
+              "y": 1198
+            }
+          }
+        ],
+        "start": {
+          "x": 260,
+          "y": 1196
+        }
+      },
+      "id": "M122_78_lower_body_foot_ridge",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Broad worn transition ridge; exact groove centre is uncertain.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 370,
+              "y": 1372
+            },
+            "control2": {
+              "x": 665,
+              "y": 1390
+            },
+            "end": {
+              "x": 820,
+              "y": 1329
+            }
+          }
+        ],
+        "start": {
+          "x": 245,
+          "y": 1328
+        }
+      },
+      "id": "M122_78_foot_groove_01",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Worn circumferential line on the visible foot; no back-side continuation inferred.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 365,
+              "y": 1394
+            },
+            "control2": {
+              "x": 660,
+              "y": 1410
+            },
+            "end": {
+              "x": 824,
+              "y": 1351
+            }
+          }
+        ],
+        "start": {
+          "x": 241,
+          "y": 1352
+        }
+      },
+      "id": "M122_78_foot_groove_02",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Worn circumferential line on the visible foot; no back-side continuation inferred.",
+      "visible": true
+    },
+    {
+      "category": "Decoration",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 370,
+              "y": 1412
+            },
+            "control2": {
+              "x": 650,
+              "y": 1428
+            },
+            "end": {
+              "x": 807,
+              "y": 1375
+            }
+          }
+        ],
+        "start": {
+          "x": 242,
+          "y": 1374
+        }
+      },
+      "id": "M122_78_foot_groove_03",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": "Worn circumferential line on the visible foot; no back-side continuation inferred.",
+      "visible": true
+    },
+    {
+      "category": "Uncertain",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": true,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 856,
+              "y": 917
+            },
+            "control2": {
+              "x": 856,
+              "y": 934
+            },
+            "end": {
+              "x": 862,
+              "y": 944
+            }
+          },
+          {
+            "control1": {
+              "x": 866,
+              "y": 952
+            },
+            "control2": {
+              "x": 875,
+              "y": 952
+            },
+            "end": {
+              "x": 879,
+              "y": 941
+            }
+          },
+          {
+            "control1": {
+              "x": 882,
+              "y": 931
+            },
+            "control2": {
+              "x": 879,
+              "y": 919
+            },
+            "end": {
+              "x": 876,
+              "y": 913
+            }
+          },
+          {
+            "control1": {
+              "x": 872,
+              "y": 909
+            },
+            "control2": {
+              "x": 866,
+              "y": 907
+            },
+            "end": {
+              "x": 861,
+              "y": 910
+            }
+          }
+        ],
+        "start": {
+          "x": 861,
+          "y": 910
+        }
+      },
+      "id": "M122_78_right_feature_uncertain",
+      "review_status": "pending",
+      "style": {
+        "dasharray": [
+          5,
+          3
+        ],
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.5
+      },
+      "transform": null,
+      "uncertainty": "Visible small vertical feature or attachment scar on the right belly; function, material boundary and original topology are uncertain. No handle is reconstructed.",
+      "visible": true
+    }
+  ],
+  "layers": [
+    {
+      "category": "Profile",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 2.2
+      },
+      "visible": true,
+      "z_order": 10
+    },
+    {
+      "category": "Detail",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.5
+      },
+      "visible": true,
+      "z_order": 20
+    },
+    {
+      "category": "Decoration",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 0.9,
+        "stroke": "#000000",
+        "stroke_width": 1.5
+      },
+      "visible": true,
+      "z_order": 30
+    },
+    {
+      "category": "Uncertain",
+      "style": {
+        "dasharray": [
+          5,
+          3
+        ],
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.5
+      },
+      "visible": true,
+      "z_order": 40
+    }
+  ],
+  "metadata": {
+    "approval_note": "Scene schema permits metadata strings only; human_approved is recorded as the string false.",
+    "blind_isolation": "Only source artifact c19b5e36-8ba1-40f0-b524-5fef786df853 and code package baaf8a14-8819-4599-b76d-959dd84f7bb7 were used.",
+    "coordinate_system": "Original photograph pixels; origin at upper-left; canvas 1071 by 1600.",
+    "drawing_scope": "Visible exterior silhouette, rim, foot, surface grooves and one uncertain right-side feature only.",
+    "human_approved": "false"
+  },
+  "parent_revision": null,
+  "scene_id": "M122_78",
+  "scene_revision": 1,
+  "schema_version": "1.0",
+  "source": {
+    "citation": "M122_78 source photograph; independent blind vector draft; no manual drawing or ground truth consulted.",
+    "evidence_type": "photograph",
+    "sha256": "1b430902f174841ab2bbde43ee67b8f40e01ec021ca4eb6035f1782d4f938831",
+    "uri": "artifact://c19b5e36-8ba1-40f0-b524-5fef786df853"
+  }
+}

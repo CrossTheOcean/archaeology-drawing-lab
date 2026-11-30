@@ -1,0 +1,569 @@
+{
+  "$defs": {
+    "BezierGeometry": {
+      "additionalProperties": false,
+      "properties": {
+        "closed": {
+          "default": false,
+          "title": "Closed",
+          "type": "boolean"
+        },
+        "kind": {
+          "const": "bezier",
+          "title": "Kind",
+          "type": "string"
+        },
+        "segments": {
+          "items": {
+            "$ref": "#/$defs/CubicSegment"
+          },
+          "minItems": 1,
+          "title": "Segments",
+          "type": "array"
+        },
+        "start": {
+          "$ref": "#/$defs/Point"
+        }
+      },
+      "required": [
+        "kind",
+        "start",
+        "segments"
+      ],
+      "title": "BezierGeometry",
+      "type": "object"
+    },
+    "Canvas": {
+      "additionalProperties": false,
+      "properties": {
+        "coordinate_unit": {
+          "default": "px",
+          "enum": [
+            "px",
+            "mm",
+            "cm"
+          ],
+          "title": "Coordinate Unit",
+          "type": "string"
+        },
+        "dpi": {
+          "default": 300,
+          "exclusiveMinimum": 0,
+          "title": "Dpi",
+          "type": "integer"
+        },
+        "height": {
+          "exclusiveMinimum": 0,
+          "title": "Height",
+          "type": "integer"
+        },
+        "physical_height": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Physical Height"
+        },
+        "physical_width": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Physical Width"
+        },
+        "scale_description": {
+          "default": "unknown",
+          "title": "Scale Description",
+          "type": "string"
+        },
+        "width": {
+          "exclusiveMinimum": 0,
+          "title": "Width",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "width",
+        "height"
+      ],
+      "title": "Canvas",
+      "type": "object"
+    },
+    "CubicSegment": {
+      "additionalProperties": false,
+      "properties": {
+        "control1": {
+          "$ref": "#/$defs/Point"
+        },
+        "control2": {
+          "$ref": "#/$defs/Point"
+        },
+        "end": {
+          "$ref": "#/$defs/Point"
+        }
+      },
+      "required": [
+        "control1",
+        "control2",
+        "end"
+      ],
+      "title": "CubicSegment",
+      "type": "object"
+    },
+    "Element": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "enum": [
+            "Profile",
+            "Profile_Mirrored",
+            "Symmetry_Line",
+            "Diameter",
+            "Application",
+            "Handle",
+            "Prospectus",
+            "Decoration",
+            "Running_Element",
+            "Running_Element_Mirrored",
+            "Detail",
+            "Uncertain"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "derived_from": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Derived From"
+        },
+        "evidence": {
+          "default": "unknown",
+          "enum": [
+            "measured",
+            "digitized",
+            "model_suggested",
+            "derived",
+            "reference",
+            "unknown"
+          ],
+          "title": "Evidence",
+          "type": "string"
+        },
+        "geometry": {
+          "discriminator": {
+            "mapping": {
+              "bezier": "#/$defs/BezierGeometry",
+              "line": "#/$defs/LineGeometry",
+              "point": "#/$defs/PointGeometry",
+              "polygon": "#/$defs/PolylineGeometry",
+              "polyline": "#/$defs/PolylineGeometry"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/LineGeometry"
+            },
+            {
+              "$ref": "#/$defs/PolylineGeometry"
+            },
+            {
+              "$ref": "#/$defs/BezierGeometry"
+            },
+            {
+              "$ref": "#/$defs/PointGeometry"
+            }
+          ],
+          "title": "Geometry"
+        },
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "review_status": {
+          "default": "pending",
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ],
+          "title": "Review Status",
+          "type": "string"
+        },
+        "style": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Style"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "transform": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Transform"
+        },
+        "uncertainty": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Uncertainty"
+        },
+        "visible": {
+          "default": true,
+          "title": "Visible",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "category",
+        "geometry"
+      ],
+      "title": "Element",
+      "type": "object"
+    },
+    "Layer": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "enum": [
+            "Profile",
+            "Profile_Mirrored",
+            "Symmetry_Line",
+            "Diameter",
+            "Application",
+            "Handle",
+            "Prospectus",
+            "Decoration",
+            "Running_Element",
+            "Running_Element_Mirrored",
+            "Detail",
+            "Uncertain"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "style": {
+          "$ref": "#/$defs/Style"
+        },
+        "visible": {
+          "default": true,
+          "title": "Visible",
+          "type": "boolean"
+        },
+        "z_order": {
+          "title": "Z Order",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "category",
+        "z_order"
+      ],
+      "title": "Layer",
+      "type": "object"
+    },
+    "LineGeometry": {
+      "additionalProperties": false,
+      "properties": {
+        "end": {
+          "$ref": "#/$defs/Point"
+        },
+        "kind": {
+          "const": "line",
+          "title": "Kind",
+          "type": "string"
+        },
+        "start": {
+          "$ref": "#/$defs/Point"
+        }
+      },
+      "required": [
+        "kind",
+        "start",
+        "end"
+      ],
+      "title": "LineGeometry",
+      "type": "object"
+    },
+    "Point": {
+      "additionalProperties": false,
+      "properties": {
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y"
+      ],
+      "title": "Point",
+      "type": "object"
+    },
+    "PointGeometry": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "point",
+          "title": "Kind",
+          "type": "string"
+        },
+        "point": {
+          "$ref": "#/$defs/Point"
+        }
+      },
+      "required": [
+        "kind",
+        "point"
+      ],
+      "title": "PointGeometry",
+      "type": "object"
+    },
+    "PolylineGeometry": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "polyline",
+            "polygon"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "points": {
+          "items": {
+            "$ref": "#/$defs/Point"
+          },
+          "minItems": 2,
+          "title": "Points",
+          "type": "array"
+        }
+      },
+      "required": [
+        "kind",
+        "points"
+      ],
+      "title": "PolylineGeometry",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "citation": {
+          "default": "unknown",
+          "title": "Citation",
+          "type": "string"
+        },
+        "evidence_type": {
+          "default": "unknown",
+          "enum": [
+            "photograph",
+            "measured_drawing",
+            "3d_scan",
+            "synthetic",
+            "other",
+            "unknown"
+          ],
+          "title": "Evidence Type",
+          "type": "string"
+        },
+        "sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sha256"
+        },
+        "uri": {
+          "default": "unknown",
+          "title": "Uri",
+          "type": "string"
+        }
+      },
+      "title": "Source",
+      "type": "object"
+    },
+    "Style": {
+      "additionalProperties": false,
+      "properties": {
+        "dasharray": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "number"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dasharray"
+        },
+        "fill": {
+          "default": "none",
+          "title": "Fill",
+          "type": "string"
+        },
+        "linecap": {
+          "default": "round",
+          "enum": [
+            "butt",
+            "round",
+            "square"
+          ],
+          "title": "Linecap",
+          "type": "string"
+        },
+        "linejoin": {
+          "default": "round",
+          "enum": [
+            "miter",
+            "round",
+            "bevel"
+          ],
+          "title": "Linejoin",
+          "type": "string"
+        },
+        "opacity": {
+          "default": 1.0,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Opacity",
+          "type": "number"
+        },
+        "stroke": {
+          "default": "#000000",
+          "title": "Stroke",
+          "type": "string"
+        },
+        "stroke_width": {
+          "default": 1.0,
+          "minimum": 0,
+          "title": "Stroke Width",
+          "type": "number"
+        }
+      },
+      "title": "Style",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "canvas": {
+      "$ref": "#/$defs/Canvas"
+    },
+    "elements": {
+      "items": {
+        "$ref": "#/$defs/Element"
+      },
+      "title": "Elements",
+      "type": "array"
+    },
+    "layers": {
+      "items": {
+        "$ref": "#/$defs/Layer"
+      },
+      "minItems": 1,
+      "title": "Layers",
+      "type": "array"
+    },
+    "metadata": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Metadata",
+      "type": "object"
+    },
+    "parent_revision": {
+      "anyOf": [
+        {
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Parent Revision"
+    },
+    "scene_id": {
+      "minLength": 1,
+      "title": "Scene Id",
+      "type": "string"
+    },
+    "scene_revision": {
+      "default": 1,
+      "minimum": 1,
+      "title": "Scene Revision",
+      "type": "integer"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source": {
+      "$ref": "#/$defs/Source"
+    }
+  },
+  "required": [
+    "scene_id",
+    "canvas",
+    "source",
+    "layers"
+  ],
+  "title": "Scene",
+  "type": "object"
+}

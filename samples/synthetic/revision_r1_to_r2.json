@@ -1,0 +1,22 @@
+{
+  "author": "offline",
+  "human_approved": false,
+  "note": "Move both neck lines downward by 10 px",
+  "operations": [
+    {
+      "dx": 0.0,
+      "dy": 10.0,
+      "element_id": "neck_left",
+      "op": "translate"
+    },
+    {
+      "dx": 0.0,
+      "dy": 10.0,
+      "element_id": "neck_right",
+      "op": "translate"
+    }
+  ],
+  "revision_id": "offline_shift_neck",
+  "schema_version": "1.0",
+  "target_scene_revision": 1
+}

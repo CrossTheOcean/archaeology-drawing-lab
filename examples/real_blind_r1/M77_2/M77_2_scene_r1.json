@@ -1,0 +1,732 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "M77_2",
+  "scene_revision": 1,
+  "parent_revision": null,
+  "canvas": {
+    "width": 1071,
+    "height": 1600,
+    "coordinate_unit": "px",
+    "dpi": 300,
+    "physical_width": null,
+    "physical_height": null,
+    "scale_description": "unknown"
+  },
+  "source": {
+    "uri": "artifact://015c0481-dfd6-4f71-85af-d771ecfa61b9",
+    "sha256": "c943514e02b91758d9df823de16f4becad406aaae737d5a0ed9fee46147cc993",
+    "evidence_type": "photograph",
+    "citation": "Blind test input photograph only"
+  },
+  "layers": [
+    {
+      "category": "Prospectus",
+      "z_order": 10,
+      "visible": true,
+      "style": {
+        "stroke": "#000000",
+        "fill": "none",
+        "stroke_width": 2.0,
+        "opacity": 1.0,
+        "dasharray": null,
+        "linecap": "round",
+        "linejoin": "round"
+      }
+    },
+    {
+      "category": "Profile",
+      "z_order": 20,
+      "visible": true,
+      "style": {
+        "stroke": "#000000",
+        "fill": "none",
+        "stroke_width": 2.4,
+        "opacity": 1.0,
+        "dasharray": null,
+        "linecap": "round",
+        "linejoin": "round"
+      }
+    },
+    {
+      "category": "Decoration",
+      "z_order": 30,
+      "visible": true,
+      "style": {
+        "stroke": "#000000",
+        "fill": "none",
+        "stroke_width": 1.8,
+        "opacity": 1.0,
+        "dasharray": null,
+        "linecap": "round",
+        "linejoin": "round"
+      }
+    },
+    {
+      "category": "Detail",
+      "z_order": 40,
+      "visible": true,
+      "style": {
+        "stroke": "#000000",
+        "fill": "none",
+        "stroke_width": 1.9,
+        "opacity": 1.0,
+        "dasharray": null,
+        "linecap": "round",
+        "linejoin": "round"
+      }
+    }
+  ],
+  "elements": [
+    {
+      "id": "m77_2_mouth_outer_rim",
+      "category": "Prospectus",
+      "geometry": {
+        "kind": "bezier",
+        "start": {
+          "x": 493,
+          "y": 471
+        },
+        "segments": [
+          {
+            "control1": {
+              "x": 493,
+              "y": 461.4
+            },
+            "control2": {
+              "x": 522.5,
+              "y": 454
+            },
+            "end": {
+              "x": 559,
+              "y": 454
+            }
+          },
+          {
+            "control1": {
+              "x": 595.5,
+              "y": 454
+            },
+            "control2": {
+              "x": 625,
+              "y": 461.4
+            },
+            "end": {
+              "x": 625,
+              "y": 471
+            }
+          },
+          {
+            "control1": {
+              "x": 625,
+              "y": 480.6
+            },
+            "control2": {
+              "x": 595.5,
+              "y": 488
+            },
+            "end": {
+              "x": 559,
+              "y": 488
+            }
+          },
+          {
+            "control1": {
+              "x": 522.5,
+              "y": 488
+            },
+            "control2": {
+              "x": 493,
+              "y": 480.6
+            },
+            "end": {
+              "x": 493,
+              "y": 471
+            }
+          }
+        ],
+        "closed": true
+      },
+      "evidence": "model_suggested",
+      "derived_from": null,
+      "transform": null,
+      "uncertainty": "口沿外缘略有磨损；闭合曲线仅连接照片中可见的前缘与后缘。",
+      "review_status": "pending",
+      "visible": true,
+      "style": null
+    },
+    {
+      "id": "m77_2_mouth_inner_opening",
+      "category": "Prospectus",
+      "geometry": {
+        "kind": "bezier",
+        "start": {
+          "x": 517,
+          "y": 469
+        },
+        "segments": [
+          {
+            "control1": {
+              "x": 517,
+              "y": 464.6
+            },
+            "control2": {
+              "x": 535.8,
+              "y": 461
+            },
+            "end": {
+              "x": 559,
+              "y": 461
+            }
+          },
+          {
+            "control1": {
+              "x": 582.2,
+              "y": 461
+            },
+            "control2": {
+              "x": 601,
+              "y": 464.6
+            },
+            "end": {
+              "x": 601,
+              "y": 469
+            }
+          },
+          {
+            "control1": {
+              "x": 601,
+              "y": 473.4
+            },
+            "control2": {
+              "x": 582.2,
+              "y": 477
+            },
+            "end": {
+              "x": 559,
+              "y": 477
+            }
+          },
+          {
+            "control1": {
+              "x": 535.8,
+              "y": 477
+            },
+            "control2": {
+              "x": 517,
+              "y": 473.4
+            },
+            "end": {
+              "x": 517,
+              "y": 469
+            }
+          }
+        ],
+        "closed": true
+      },
+      "evidence": "model_suggested",
+      "derived_from": null,
+      "transform": null,
+      "uncertainty": "仅描可见口内开口边缘，不推测内部深度或器壁厚度。",
+      "review_status": "pending",
+      "visible": true,
+      "style": null
+    },
+    {
+      "id": "m77_2_profile_left",
+      "category": "Profile",
+      "geometry": {
+        "kind": "bezier",
+        "start": {
+          "x": 493,
+          "y": 471
+        },
+        "segments": [
+          {
+            "control1": {
+              "x": 493,
+              "y": 480
+            },
+            "control2": {
+              "x": 488,
+              "y": 489
+            },
+            "end": {
+              "x": 477,
+              "y": 495
+            }
+          },
+          {
+            "control1": {
+              "x": 459,
+              "y": 505
+            },
+            "control2": {
+              "x": 446,
+              "y": 516
+            },
+            "end": {
+              "x": 446,
+              "y": 535
+            }
+          },
+          {
+            "control1": {
+              "x": 443,
+              "y": 564
+            },
+            "control2": {
+              "x": 456,
+              "y": 601
+            },
+            "end": {
+              "x": 465,
+              "y": 627
+            }
+          },
+          {
+            "control1": {
+              "x": 472,
+              "y": 655
+            },
+            "control2": {
+              "x": 471,
+              "y": 700
+            },
+            "end": {
+              "x": 463,
+              "y": 742
+            }
+          },
+          {
+            "control1": {
+              "x": 455,
+              "y": 784
+            },
+            "control2": {
+              "x": 435,
+              "y": 812
+            },
+            "end": {
+              "x": 396,
+              "y": 826
+            }
+          },
+          {
+            "control1": {
+              "x": 322,
+              "y": 839
+            },
+            "control2": {
+              "x": 237,
+              "y": 865
+            },
+            "end": {
+              "x": 184,
+              "y": 918
+            }
+          },
+          {
+            "control1": {
+              "x": 144,
+              "y": 957
+            },
+            "control2": {
+              "x": 126,
+              "y": 1006
+            },
+            "end": {
+              "x": 126,
+              "y": 1057
+            }
+          },
+          {
+            "control1": {
+              "x": 127,
+              "y": 1137
+            },
+            "control2": {
+              "x": 164,
+              "y": 1201
+            },
+            "end": {
+              "x": 221,
+              "y": 1251
+            }
+          },
+          {
+            "control1": {
+              "x": 240,
+              "y": 1268
+            },
+            "control2": {
+              "x": 257,
+              "y": 1281
+            },
+            "end": {
+              "x": 268,
+              "y": 1290
+            }
+          },
+          {
+            "control1": {
+              "x": 253,
+              "y": 1316
+            },
+            "control2": {
+              "x": 239,
+              "y": 1340
+            },
+            "end": {
+              "x": 231,
+              "y": 1363
+            }
+          },
+          {
+            "control1": {
+              "x": 229,
+              "y": 1385
+            },
+            "control2": {
+              "x": 242,
+              "y": 1404
+            },
+            "end": {
+              "x": 267,
+              "y": 1421
+            }
+          }
+        ],
+        "closed": false
+      },
+      "evidence": "model_suggested",
+      "derived_from": null,
+      "transform": null,
+      "uncertainty": "左侧外轮廓按可见剪影描记；磨损处不作缺损复原。",
+      "review_status": "pending",
+      "visible": true,
+      "style": null
+    },
+    {
+      "id": "m77_2_profile_right",
+      "category": "Profile",
+      "geometry": {
+        "kind": "bezier",
+        "start": {
+          "x": 625,
+          "y": 471
+        },
+        "segments": [
+          {
+            "control1": {
+              "x": 625,
+              "y": 480
+            },
+            "control2": {
+              "x": 624,
+              "y": 489
+            },
+            "end": {
+              "x": 635,
+              "y": 495
+            }
+          },
+          {
+            "control1": {
+              "x": 653,
+              "y": 507
+            },
+            "control2": {
+              "x": 668,
+              "y": 517
+            },
+            "end": {
+              "x": 669,
+              "y": 537
+            }
+          },
+          {
+            "control1": {
+              "x": 670,
+              "y": 568
+            },
+            "control2": {
+              "x": 650,
+              "y": 607
+            },
+            "end": {
+              "x": 624,
+              "y": 633
+            }
+          },
+          {
+            "control1": {
+              "x": 612,
+              "y": 656
+            },
+            "control2": {
+              "x": 609,
+              "y": 699
+            },
+            "end": {
+              "x": 610,
+              "y": 742
+            }
+          },
+          {
+            "control1": {
+              "x": 613,
+              "y": 779
+            },
+            "control2": {
+              "x": 629,
+              "y": 806
+            },
+            "end": {
+              "x": 668,
+              "y": 826
+            }
+          },
+          {
+            "control1": {
+              "x": 744,
+              "y": 844
+            },
+            "control2": {
+              "x": 824,
+              "y": 883
+            },
+            "end": {
+              "x": 870,
+              "y": 941
+            }
+          },
+          {
+            "control1": {
+              "x": 901,
+              "y": 981
+            },
+            "control2": {
+              "x": 916,
+              "y": 1024
+            },
+            "end": {
+              "x": 915,
+              "y": 1072
+            }
+          },
+          {
+            "control1": {
+              "x": 913,
+              "y": 1147
+            },
+            "control2": {
+              "x": 875,
+              "y": 1215
+            },
+            "end": {
+              "x": 813,
+              "y": 1260
+            }
+          },
+          {
+            "control1": {
+              "x": 783,
+              "y": 1282
+            },
+            "control2": {
+              "x": 755,
+              "y": 1297
+            },
+            "end": {
+              "x": 735,
+              "y": 1307
+            }
+          },
+          {
+            "control1": {
+              "x": 744,
+              "y": 1331
+            },
+            "control2": {
+              "x": 753,
+              "y": 1355
+            },
+            "end": {
+              "x": 758,
+              "y": 1374
+            }
+          },
+          {
+            "control1": {
+              "x": 764,
+              "y": 1392
+            },
+            "control2": {
+              "x": 751,
+              "y": 1409
+            },
+            "end": {
+              "x": 727,
+              "y": 1422
+            }
+          }
+        ],
+        "closed": false
+      },
+      "evidence": "model_suggested",
+      "derived_from": null,
+      "transform": null,
+      "uncertainty": "右侧外轮廓按可见剪影描记；磨损处不作缺损复原。",
+      "review_status": "pending",
+      "visible": true,
+      "style": null
+    },
+    {
+      "id": "m77_2_foot_base_front",
+      "category": "Detail",
+      "geometry": {
+        "kind": "bezier",
+        "start": {
+          "x": 267,
+          "y": 1421
+        },
+        "segments": [
+          {
+            "control1": {
+              "x": 370,
+              "y": 1468
+            },
+            "control2": {
+              "x": 588,
+              "y": 1485
+            },
+            "end": {
+              "x": 727,
+              "y": 1422
+            }
+          }
+        ],
+        "closed": false
+      },
+      "evidence": "model_suggested",
+      "derived_from": null,
+      "transform": null,
+      "uncertainty": "圈足最低外缘受拍摄角度与阴影影响，线位为近似描记。",
+      "review_status": "pending",
+      "visible": true,
+      "style": null
+    },
+    {
+      "id": "m77_2_foot_upper_junction",
+      "category": "Detail",
+      "geometry": {
+        "kind": "bezier",
+        "start": {
+          "x": 268,
+          "y": 1290
+        },
+        "segments": [
+          {
+            "control1": {
+              "x": 374,
+              "y": 1338
+            },
+            "control2": {
+              "x": 625,
+              "y": 1360
+            },
+            "end": {
+              "x": 735,
+              "y": 1307
+            }
+          }
+        ],
+        "closed": false
+      },
+      "evidence": "model_suggested",
+      "derived_from": null,
+      "transform": null,
+      "uncertainty": "腹部与圈足交界线局部被剥蚀和色差遮蔽，仅描可见前缘。",
+      "review_status": "pending",
+      "visible": true,
+      "style": null
+    },
+    {
+      "id": "m77_2_neck_cord_upper",
+      "category": "Decoration",
+      "geometry": {
+        "kind": "bezier",
+        "start": {
+          "x": 461,
+          "y": 616
+        },
+        "segments": [
+          {
+            "control1": {
+              "x": 500,
+              "y": 632
+            },
+            "control2": {
+              "x": 578,
+              "y": 641
+            },
+            "end": {
+              "x": 624,
+              "y": 628
+            }
+          }
+        ],
+        "closed": false
+      },
+      "evidence": "model_suggested",
+      "derived_from": null,
+      "transform": null,
+      "uncertainty": "蒜头形颈下部上道弦纹，前端可见；背面延伸未补绘。",
+      "review_status": "pending",
+      "visible": true,
+      "style": null
+    },
+    {
+      "id": "m77_2_neck_cord_lower",
+      "category": "Decoration",
+      "geometry": {
+        "kind": "bezier",
+        "start": {
+          "x": 464,
+          "y": 628
+        },
+        "segments": [
+          {
+            "control1": {
+              "x": 510,
+              "y": 646
+            },
+            "control2": {
+              "x": 578,
+              "y": 650
+            },
+            "end": {
+              "x": 620,
+              "y": 640
+            }
+          }
+        ],
+        "closed": false
+      },
+      "evidence": "model_suggested",
+      "derived_from": null,
+      "transform": null,
+      "uncertainty": "蒜头形颈下部下道弦纹，局部模糊；背面延伸未补绘。",
+      "review_status": "pending",
+      "visible": true,
+      "style": null
+    }
+  ],
+  "metadata": {
+    "sample_id": "M77_2",
+    "human_approved": "false",
+    "input_isolation": "Only source photograph 015c0481-dfd6-4f71-85af-d771ecfa61b9 and generic archdraw package baaf8a14-8819-4599-b76d-959dd84f7bb7 were used.",
+    "drawing_scope": "Visible contours, mouth rim, foot and neck decoration only; no hidden reconstruction.",
+    "coordinate_basis": "Original photograph pixels, 1071 by 1600."
+  }
+}

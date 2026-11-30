@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "check_id": "layers",
+      "evidence": {
+        "order": "Profile,Handle,Detail,Decoration,Uncertain"
+      },
+      "message": "5 deterministic layers; 20 elements",
+      "status": "pass"
+    },
+    {
+      "check_id": "canvas_bounds",
+      "evidence": {
+        "elements": ""
+      },
+      "message": "All geometry coordinates are within canvas",
+      "status": "pass"
+    },
+    {
+      "check_id": "closure_inventory",
+      "evidence": {
+        "closed": ""
+      },
+      "message": "0 explicitly closed elements; open profiles are not auto-closed",
+      "status": "pass"
+    },
+    {
+      "check_id": "mirror_geometry",
+      "evidence": {
+        "max_error": "",
+        "missing_sources": ""
+      },
+      "message": "No mirrored geometry",
+      "status": "not_applicable"
+    },
+    {
+      "check_id": "svg_parse",
+      "evidence": {},
+      "message": "SVG XML and 20 Bézier paths parsed successfully",
+      "status": "pass"
+    },
+    {
+      "check_id": "png_render",
+      "evidence": {},
+      "message": "PNG is valid and nonblank: 1067x1600",
+      "status": "pass"
+    },
+    {
+      "check_id": "source_provenance",
+      "evidence": {},
+      "message": "Source SHA-256 recorded",
+      "status": "pass"
+    },
+    {
+      "check_id": "model_suggestions",
+      "evidence": {
+        "model": "m181_1_rim_rear_edge,m181_1_profile_left_upper,m181_1_handle_left_outer,m181_1_handle_left_inner_visible,m181_1_profile_left_lower_body,m181_1_profile_right_upper,m181_1_handle_right_outer,m181_1_profile_right_lower_body,m181_1_body_foot_junction,m181_1_foot_left_profile,m181_1_foot_right_profile,m181_1_foot_base_edge,m181_1_rim_front_edge,m181_1_rim_lower_boundary,m181_1_rim_paint_lower_edge,m181_1_neck_paint_upper_edge,m181_1_neck_paint_lower_edge,m181_1_body_paint_trace,m181_1_body_paint_trace_right,m181_1_foot_paint_lower_edge",
+        "pending": "m181_1_rim_rear_edge,m181_1_profile_left_upper,m181_1_handle_left_outer,m181_1_handle_left_inner_visible,m181_1_profile_left_lower_body,m181_1_profile_right_upper,m181_1_handle_right_outer,m181_1_profile_right_lower_body,m181_1_body_foot_junction,m181_1_foot_left_profile,m181_1_foot_right_profile,m181_1_foot_base_edge,m181_1_rim_front_edge,m181_1_rim_lower_boundary,m181_1_rim_paint_lower_edge,m181_1_neck_paint_upper_edge,m181_1_neck_paint_lower_edge,m181_1_body_paint_trace,m181_1_body_paint_trace_right,m181_1_foot_paint_lower_edge"
+      },
+      "message": "Model/pending elements require expert review",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "uncertainty",
+      "evidence": {
+        "elements": "m181_1_rim_rear_edge,m181_1_handle_left_outer,m181_1_handle_left_inner_visible,m181_1_handle_right_outer,m181_1_body_foot_junction,m181_1_rim_front_edge,m181_1_rim_paint_lower_edge,m181_1_neck_paint_upper_edge,m181_1_neck_paint_lower_edge,m181_1_body_paint_trace,m181_1_body_paint_trace_right,m181_1_foot_paint_lower_edge"
+      },
+      "message": "Uncertain areas must remain explicitly marked",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "measurement_accuracy",
+      "evidence": {},
+      "message": "Pixel/vector checks cannot verify measured dimensions or scale",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "archaeological_semantics",
+      "evidence": {},
+      "message": "A qualified archaeologist must verify topology, completeness and drawing conventions",
+      "status": "manual_review"
+    }
+  ],
+  "overall_status": "manual_review",
+  "scene_id": "M181_1_scene",
+  "scene_revision": 1
+}

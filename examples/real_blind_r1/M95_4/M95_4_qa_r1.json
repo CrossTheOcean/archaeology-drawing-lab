@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "check_id": "layers",
+      "evidence": {
+        "order": "Profile,Prospectus,Detail,Decoration,Running_Element,Application,Handle,Uncertain"
+      },
+      "message": "8 deterministic layers; 25 elements",
+      "status": "pass"
+    },
+    {
+      "check_id": "canvas_bounds",
+      "evidence": {
+        "elements": ""
+      },
+      "message": "All geometry coordinates are within canvas",
+      "status": "pass"
+    },
+    {
+      "check_id": "closure_inventory",
+      "evidence": {
+        "closed": "m95_4_rim_inner_opening_visible"
+      },
+      "message": "1 explicitly closed elements; open profiles are not auto-closed",
+      "status": "pass"
+    },
+    {
+      "check_id": "mirror_geometry",
+      "evidence": {
+        "max_error": "",
+        "missing_sources": ""
+      },
+      "message": "No mirrored geometry",
+      "status": "not_applicable"
+    },
+    {
+      "check_id": "svg_parse",
+      "evidence": {},
+      "message": "SVG XML and 25 Bézier paths parsed successfully",
+      "status": "pass"
+    },
+    {
+      "check_id": "png_render",
+      "evidence": {},
+      "message": "PNG is valid and nonblank: 1071x1600",
+      "status": "pass"
+    },
+    {
+      "check_id": "source_provenance",
+      "evidence": {},
+      "message": "Source SHA-256 recorded",
+      "status": "pass"
+    },
+    {
+      "check_id": "model_suggestions",
+      "evidence": {
+        "model": "",
+        "pending": "m95_4_profile_left_outer,m95_4_profile_right_outer,m95_4_profile_foot_base_front,m95_4_rim_outer_rear_arc,m95_4_rim_front_upper_arc,m95_4_rim_front_lower_arc,m95_4_rim_inner_opening_visible,m95_4_neck_base_visible_arc,m95_4_band_01_left_visible,m95_4_band_01_right_visible,m95_4_band_02_left_visible,m95_4_band_02_right_visible,m95_4_band_03_left_visible,m95_4_band_03_right_visible,m95_4_band_04_left_visible,m95_4_band_04_right_visible,m95_4_band_05_left_visible,m95_4_band_05_right_visible,m95_4_foot_upper_junction_visible,m95_4_foot_horizontal_trace_ambiguous,m95_4_mask_upper_visible,m95_4_mask_left_visible,m95_4_mask_right_visible,m95_4_ring_outer_visible,m95_4_ring_inner_visible"
+      },
+      "message": "Model/pending elements require expert review",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "uncertainty",
+      "evidence": {
+        "elements": "m95_4_rim_outer_rear_arc,m95_4_rim_front_upper_arc,m95_4_rim_front_lower_arc,m95_4_rim_inner_opening_visible,m95_4_neck_base_visible_arc,m95_4_band_01_left_visible,m95_4_band_01_right_visible,m95_4_band_02_left_visible,m95_4_band_02_right_visible,m95_4_band_03_left_visible,m95_4_band_03_right_visible,m95_4_band_04_left_visible,m95_4_band_04_right_visible,m95_4_band_05_left_visible,m95_4_band_05_right_visible,m95_4_foot_upper_junction_visible,m95_4_foot_horizontal_trace_ambiguous,m95_4_mask_upper_visible,m95_4_mask_left_visible,m95_4_mask_right_visible,m95_4_ring_outer_visible,m95_4_ring_inner_visible"
+      },
+      "message": "Uncertain areas must remain explicitly marked",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "measurement_accuracy",
+      "evidence": {},
+      "message": "Pixel/vector checks cannot verify measured dimensions or scale",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "archaeological_semantics",
+      "evidence": {},
+      "message": "A qualified archaeologist must verify topology, completeness and drawing conventions",
+      "status": "manual_review"
+    }
+  ],
+  "overall_status": "manual_review",
+  "scene_id": "M95_4_blind_visible_only",
+  "scene_revision": 1
+}

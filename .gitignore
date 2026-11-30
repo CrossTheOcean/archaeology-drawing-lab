@@ -1,0 +1,20 @@
+# credentials and local configuration
+.env
+.env.*
+*secret*
+*token*
+# original archaeological images, manuscripts, third-party archives and PDFs
+data/
+external/
+papers/
+manuscript/
+analysis/
+# raw-image comparison plates and complete review packet
+experiments/review_packet/
+**/*comparison.jpg
+# local runtime artifacts
+.cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store

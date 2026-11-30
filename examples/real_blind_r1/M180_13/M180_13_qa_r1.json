@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "check_id": "layers",
+      "evidence": {
+        "order": "Profile,Prospectus,Handle,Application,Decoration,Detail,Uncertain"
+      },
+      "message": "7 deterministic layers; 28 elements",
+      "status": "pass"
+    },
+    {
+      "check_id": "canvas_bounds",
+      "evidence": {
+        "elements": ""
+      },
+      "message": "All geometry coordinates are within canvas",
+      "status": "pass"
+    },
+    {
+      "check_id": "closure_inventory",
+      "evidence": {
+        "closed": "m180_13_handle_left_outline,m180_13_handle_right_outline,m180_13_application_lid_loop_left_outer,m180_13_application_lid_loop_left_opening,m180_13_application_lid_loop_right_outer,m180_13_application_lid_loop_right_opening,m180_13_application_lid_loop_rear_outer,m180_13_uncertain_lid_center_horizontal_fragment,m180_13_uncertain_lid_center_upright_fragment"
+      },
+      "message": "9 explicitly closed elements; open profiles are not auto-closed",
+      "status": "pass"
+    },
+    {
+      "check_id": "mirror_geometry",
+      "evidence": {
+        "max_error": "",
+        "missing_sources": ""
+      },
+      "message": "No mirrored geometry",
+      "status": "not_applicable"
+    },
+    {
+      "check_id": "svg_parse",
+      "evidence": {},
+      "message": "SVG XML and 26 Bézier paths parsed successfully",
+      "status": "pass"
+    },
+    {
+      "check_id": "png_render",
+      "evidence": {},
+      "message": "PNG is valid and nonblank: 1600x1067",
+      "status": "pass"
+    },
+    {
+      "check_id": "source_provenance",
+      "evidence": {},
+      "message": "Source SHA-256 recorded",
+      "status": "pass"
+    },
+    {
+      "check_id": "model_suggestions",
+      "evidence": {
+        "model": "m180_13_uncertain_lid_loop_rear_inner,m180_13_uncertain_lid_center_horizontal_fragment,m180_13_uncertain_lid_center_upright_fragment",
+        "pending": "m180_13_profile_body_left_wall,m180_13_profile_body_right_wall,m180_13_profile_body_lower_bowl,m180_13_profile_lid_outer_left,m180_13_profile_lid_outer_mid_left,m180_13_profile_lid_outer_mid_right,m180_13_profile_lid_outer_right,m180_13_prospectus_lid_body_seam,m180_13_prospectus_rim_lower_edge,m180_13_handle_left_outline,m180_13_handle_right_outline,m180_13_detail_handle_left_top,m180_13_detail_handle_left_groove,m180_13_detail_handle_right_top,m180_13_detail_handle_right_groove,m180_13_application_lid_loop_left_outer,m180_13_application_lid_loop_left_opening,m180_13_application_lid_loop_right_outer,m180_13_application_lid_loop_right_opening,m180_13_application_lid_loop_rear_outer,m180_13_application_leg_left_outline,m180_13_application_leg_right_outline,m180_13_decoration_body_cordon_upper,m180_13_decoration_body_cordon_lower,m180_13_decoration_body_cordon_lower_groove,m180_13_uncertain_lid_loop_rear_inner,m180_13_uncertain_lid_center_horizontal_fragment,m180_13_uncertain_lid_center_upright_fragment"
+      },
+      "message": "Model/pending elements require expert review",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "uncertainty",
+      "evidence": {
+        "elements": "m180_13_application_lid_loop_rear_outer,m180_13_decoration_body_cordon_lower_groove,m180_13_uncertain_lid_loop_rear_inner,m180_13_uncertain_lid_center_horizontal_fragment,m180_13_uncertain_lid_center_upright_fragment"
+      },
+      "message": "Uncertain areas must remain explicitly marked",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "measurement_accuracy",
+      "evidence": {},
+      "message": "Pixel/vector checks cannot verify measured dimensions or scale",
+      "status": "manual_review"
+    },
+    {
+      "check_id": "archaeological_semantics",
+      "evidence": {},
+      "message": "A qualified archaeologist must verify topology, completeness and drawing conventions",
+      "status": "manual_review"
+    }
+  ],
+  "overall_status": "manual_review",
+  "scene_id": "M180_13",
+  "scene_revision": 1
+}

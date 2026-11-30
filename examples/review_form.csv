@@ -1,0 +1,6 @@
+﻿sample_id,reviewer,review_date,overall_score_1_5,contour_score_1_5,rim_score_1_5,decoration_score_1_5,attachments_score_1_5,foot_score_1_5,omission_count,hallucination_count,unacceptable_error_count,correction_time_minutes,publication_ready_yes_no,comments
+M95_4,,,,,,,,,,,,,,
+M122_78,,,,,,,,,,,,,,
+M180_13,,,,,,,,,,,,,,
+M181_1,,,,,,,,,,,,,,
+M77_2,,,,,,,,,,,,,,

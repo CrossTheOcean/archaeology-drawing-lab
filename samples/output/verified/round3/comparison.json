@@ -1,0 +1,22 @@
+{
+  "changed_pixel_fraction_threshold_0_04": 0.016893055555555557,
+  "compared_size": [
+    1200,
+    1200
+  ],
+  "interpretation": "Auxiliary image difference only; not a measure of archaeological correctness.",
+  "mse_0_1": 0.007949365302920341,
+  "original_sizes": {
+    "reference": [
+      600,
+      600
+    ],
+    "rendered": [
+      1200,
+      1200
+    ]
+  },
+  "overlay": "samples/output/verified/round3/overlay.png",
+  "reference_resampled": true,
+  "side_by_side": "samples/output/verified/round3/side_by_side.png"
+}

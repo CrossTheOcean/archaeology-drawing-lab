@@ -1,0 +1,426 @@
+{
+  "canvas": {
+    "coordinate_unit": "px",
+    "dpi": 300,
+    "height": 600,
+    "physical_height": null,
+    "physical_width": null,
+    "scale_description": "synthetic; not for measurement",
+    "width": 600
+  },
+  "elements": [
+    {
+      "category": "Profile",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 175.0,
+              "y": 180.0
+            },
+            "control2": {
+              "x": 175.0,
+              "y": 300.0
+            },
+            "end": {
+              "x": 230.0,
+              "y": 400.0
+            }
+          },
+          {
+            "control1": {
+              "x": 250.0,
+              "y": 440.0
+            },
+            "control2": {
+              "x": 270.0,
+              "y": 460.0
+            },
+            "end": {
+              "x": 300.0,
+              "y": 470.0
+            }
+          }
+        ],
+        "start": {
+          "x": 220.0,
+          "y": 110.0
+        }
+      },
+      "id": "profile_left",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Symmetry_Line",
+      "derived_from": null,
+      "evidence": "derived",
+      "geometry": {
+        "kind": "polyline",
+        "points": [
+          {
+            "x": 300.0,
+            "y": 50.0
+          },
+          {
+            "x": 300.0,
+            "y": 540.0
+          }
+        ]
+      },
+      "id": "axis",
+      "review_status": "pending",
+      "style": {
+        "dasharray": [
+          5.0,
+          4.0
+        ],
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#888888",
+        "stroke_width": 0.8
+      },
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Running_Element",
+      "derived_from": null,
+      "evidence": "digitized",
+      "geometry": {
+        "kind": "polyline",
+        "points": [
+          {
+            "x": 225.0,
+            "y": 150.0
+          },
+          {
+            "x": 260.0,
+            "y": 155.0
+          },
+          {
+            "x": 300.0,
+            "y": 160.0
+          }
+        ]
+      },
+      "id": "neck_left",
+      "review_status": "pending",
+      "style": null,
+      "transform": null,
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Uncertain",
+      "derived_from": null,
+      "evidence": "model_suggested",
+      "geometry": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 180.0,
+            "y": 260.0
+          },
+          {
+            "x": 205.0,
+            "y": 260.0
+          },
+          {
+            "x": 205.0,
+            "y": 290.0
+          },
+          {
+            "x": 180.0,
+            "y": 290.0
+          }
+        ]
+      },
+      "id": "damage_01",
+      "review_status": "pending",
+      "style": {
+        "dasharray": [
+          3.0,
+          3.0
+        ],
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#aa3333",
+        "stroke_width": 1.0
+      },
+      "transform": null,
+      "uncertainty": "Synthetic ambiguous edge; not measured",
+      "visible": true
+    },
+    {
+      "category": "Profile_Mirrored",
+      "derived_from": "profile_left",
+      "evidence": "derived",
+      "geometry": {
+        "closed": false,
+        "kind": "bezier",
+        "segments": [
+          {
+            "control1": {
+              "x": 425.0,
+              "y": 180.0
+            },
+            "control2": {
+              "x": 425.0,
+              "y": 300.0
+            },
+            "end": {
+              "x": 370.0,
+              "y": 400.0
+            }
+          },
+          {
+            "control1": {
+              "x": 350.0,
+              "y": 440.0
+            },
+            "control2": {
+              "x": 330.0,
+              "y": 460.0
+            },
+            "end": {
+              "x": 300.0,
+              "y": 470.0
+            }
+          }
+        ],
+        "start": {
+          "x": 380.0,
+          "y": 110.0
+        }
+      },
+      "id": "profile_right",
+      "review_status": "pending",
+      "style": null,
+      "transform": "mirror_x:300",
+      "uncertainty": null,
+      "visible": true
+    },
+    {
+      "category": "Running_Element_Mirrored",
+      "derived_from": "neck_left",
+      "evidence": "derived",
+      "geometry": {
+        "kind": "polyline",
+        "points": [
+          {
+            "x": 375.0,
+            "y": 150.0
+          },
+          {
+            "x": 340.0,
+            "y": 155.0
+          },
+          {
+            "x": 300.0,
+            "y": 160.0
+          }
+        ]
+      },
+      "id": "neck_right",
+      "review_status": "pending",
+      "style": null,
+      "transform": "mirror_x:300",
+      "uncertainty": null,
+      "visible": true
+    }
+  ],
+  "layers": [
+    {
+      "category": "Symmetry_Line",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.0
+      },
+      "visible": true,
+      "z_order": 0
+    },
+    {
+      "category": "Diameter",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.0
+      },
+      "visible": true,
+      "z_order": 1
+    },
+    {
+      "category": "Profile",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.0
+      },
+      "visible": true,
+      "z_order": 2
+    },
+    {
+      "category": "Profile_Mirrored",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.0
+      },
+      "visible": true,
+      "z_order": 3
+    },
+    {
+      "category": "Running_Element",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.0
+      },
+      "visible": true,
+      "z_order": 4
+    },
+    {
+      "category": "Running_Element_Mirrored",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.0
+      },
+      "visible": true,
+      "z_order": 5
+    },
+    {
+      "category": "Decoration",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.0
+      },
+      "visible": true,
+      "z_order": 6
+    },
+    {
+      "category": "Application",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.0
+      },
+      "visible": true,
+      "z_order": 7
+    },
+    {
+      "category": "Handle",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.0
+      },
+      "visible": true,
+      "z_order": 8
+    },
+    {
+      "category": "Prospectus",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.0
+      },
+      "visible": true,
+      "z_order": 9
+    },
+    {
+      "category": "Detail",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.0
+      },
+      "visible": true,
+      "z_order": 10
+    },
+    {
+      "category": "Uncertain",
+      "style": {
+        "dasharray": null,
+        "fill": "none",
+        "linecap": "round",
+        "linejoin": "round",
+        "opacity": 1.0,
+        "stroke": "#000000",
+        "stroke_width": 1.0
+      },
+      "visible": true,
+      "z_order": 11
+    }
+  ],
+  "metadata": {},
+  "parent_revision": null,
+  "scene_id": "synthetic_vessel",
+  "scene_revision": 1,
+  "schema_version": "1.0",
+  "source": {
+    "citation": "Generated test fixture",
+    "evidence_type": "synthetic",
+    "sha256": "f66f2fd5f97e2e0e739e78a538f94eee56334da03da009f9f945ef4f470f8d93",
+    "uri": "samples/synthetic/reference.png"
+  }
+}
