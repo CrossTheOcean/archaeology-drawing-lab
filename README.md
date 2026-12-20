@@ -181,3 +181,7 @@ pytest
 当前结果为 `10 passed`。环境版本见 `docs/environment.txt`，原始输出见 `docs/pytest_output.txt`。
 
 本项目当前是经过合成样例验证的软件原型，不是考古自动制图结论。下一阶段需要真实器物、Kimi API、人工线图对照和考古专家复核。
+
+## 许可证
+
+原创代码、文档与合成样例采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。第三方作品以及权利尚未明确的真实样件衍生材料不在本次许可授权范围内，详见 [NOTICE.md](NOTICE.md)。

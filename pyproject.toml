@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Provenance-aware layered SVG drawing and revision checks for archaeological illustration"
 readme = "README.md"
 requires-python = ">=3.11"
+license = {file = "LICENSE"}
 dependencies = [
   "CairoSVG>=2.7",
   "Pillow>=10",

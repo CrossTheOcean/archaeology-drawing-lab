@@ -30,4 +30,4 @@ git remote add origin https://github.com/CrossTheOcean/archaeology-drawing-lab.g
 git push -u origin main
 ```
 
-按 GitHub 提示完成授权。当前 NOTICE 尚未选择开源许可证，默认版权规则适用；公开复用前请补充明确许可。
+按 GitHub 提示完成授权。当前原创代码、文档及合成样例采用 MITNC-1.0，许可范围与第三方材料例外见 LICENSE 和 NOTICE.md。

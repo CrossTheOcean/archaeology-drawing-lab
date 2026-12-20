@@ -4,4 +4,4 @@ This project was developed with reference to PyPotteryTrace, PyPotteryInk, SVGen
 
 Real-sample directories contain AI-derived Scene JSON, SVG, PNG, QA and generation notes only. Original artifact photographs, human line drawings, comparison plates and publication screenshots are excluded. The v6 manuscript is intentionally excluded.
 
-No open-source license has been selected yet. Default copyright applies; do not reuse or redistribute the code or data until an explicit license is added or permission is obtained from the repository owner.
+The repository owner’s original code, documentation, and synthetic examples are licensed under MITNC-1.0 (see LICENSE). Third-party works and real-sample derived materials whose rights have not been cleared are excluded; no additional license is granted for such materials.
